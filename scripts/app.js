@@ -40,11 +40,13 @@ window.addEventListener('DOMContentLoaded', () => {
 
 function bindEvents() {
     document.addEventListener('keydown', handleQuizShortcut);
+    bindFlashcardEvents();
     const actions = {
         'toggle-subject': () => toggleSubjectDropdown(),
         'open-subject': () => toggleSubjectDropdown(true),
         'refresh-subjects': refreshSubjects,
         'show-quiz': () => switchView('quiz'),
+        'show-flashcard': () => switchView('flashcard'),
         'show-list': () => switchView('list'),
         'shuffle': shuffleCards,
         'restart': restartQuiz,
@@ -57,6 +59,17 @@ function bindEvents() {
         'return-main': returnToMainQuiz,
         'toggle-current-bookmark': toggleCurrentBookmark,
         'toggle-header': toggleHeader,
+        'flashcard-filter-all': () => setFlashcardFilter('all'),
+        'flashcard-filter-learning': () => setFlashcardFilter('learning'),
+        'flashcard-filter-starred': () => setFlashcardFilter('starred'),
+        'flashcard-shuffle': shuffleFlashcards,
+        'flashcard-reset': resetFlashcards,
+        'flashcard-prev': () => navigateFlashcard(-1),
+        'flashcard-next': () => navigateFlashcard(1),
+        'flashcard-flip': () => flipFlashcard(),
+        'flashcard-learning': () => rateFlashcard('learning'),
+        'flashcard-known': () => rateFlashcard('known'),
+        'flashcard-bookmark': toggleCurrentFlashcardBookmark,
     };
 
     document.querySelectorAll('[data-action]').forEach(button => {
@@ -110,7 +123,7 @@ function setCatalogNotice(title, message) {
 
 async function getCatalog() {
     // GitHub Actions tạo danh mục này từ toàn bộ data/**/*.json khi deploy.
-    const response = await fetch('data/index.json', {cache: 'no-store'});
+    const response = await fetch('data/index.json', { cache: 'no-store' });
     if (!response.ok) throw new Error('Không tìm thấy data/index.json; kiểm tra GitHub Actions hoặc chạy npm run build:catalog');
     const data = await response.json();
     const items = Array.isArray(data) ? data : data.quizzes;
@@ -127,8 +140,8 @@ async function refreshSubjects() {
         const records = await getCatalog();
         if (requestId !== catalogFetchCounter) return;
         quizCatalog = records.filter(item => item && typeof item.path === 'string' && item.path.startsWith('data/') && item.path.endsWith('.json'))
-            .map(item => ({path: item.path, name: String(item.name || item.title || item.path.split('/').pop().replace(/\.json$/i, '')), count: item.count}));
-        quizCatalog.sort((a, b) => a.name.localeCompare(b.name, 'vi', {numeric: true}));
+            .map(item => ({ path: item.path, name: String(item.name || item.title || item.path.split('/').pop().replace(/\.json$/i, '')), count: item.count }));
+        quizCatalog.sort((a, b) => a.name.localeCompare(b.name, 'vi', { numeric: true }));
         renderSubjectOptions();
         if (!quizCatalog.length) {
             if (!quizData) trigger.textContent = 'Chưa có môn học';
@@ -192,7 +205,7 @@ function renderSubjectOptions() {
         count.className = 'text-muted text-xs whitespace-nowrap';
         count.textContent = Number.isInteger(item.count) ? `${item.count} câu` : '';
         option.append(icon, label, count);
-        option.addEventListener('click', () => {closeSubjectDropdown(); loadSelectedQuiz(item.path);});
+        option.addEventListener('click', () => { closeSubjectDropdown(); loadSelectedQuiz(item.path); });
         box.append(option);
     });
 }
@@ -200,22 +213,22 @@ function renderSubjectOptions() {
 function onSubjectSearchKeydown(event) {
     const options = [...document.querySelectorAll('#subject-options .subject-option')];
     if (!options.length) return;
-    if (event.key === 'ArrowDown') {event.preventDefault(); options[0].focus();}
-    else if (event.key === 'Enter') {event.preventDefault(); options[0].click();}
+    if (event.key === 'ArrowDown') { event.preventDefault(); options[0].focus(); }
+    else if (event.key === 'Enter') { event.preventDefault(); options[0].click(); }
 }
 document.addEventListener('keydown', event => {
     if (!event.target.matches('#subject-options .subject-option')) return;
     const options = [...document.querySelectorAll('#subject-options .subject-option')];
     const position = options.indexOf(event.target);
-    if (event.key === 'ArrowDown') {event.preventDefault(); options[Math.min(position + 1, options.length - 1)]?.focus();}
-    if (event.key === 'ArrowUp') {event.preventDefault(); position ? options[position - 1].focus() : document.getElementById('subject-search').focus();}
+    if (event.key === 'ArrowDown') { event.preventDefault(); options[Math.min(position + 1, options.length - 1)]?.focus(); }
+    if (event.key === 'ArrowUp') { event.preventDefault(); position ? options[position - 1].focus() : document.getElementById('subject-search').focus(); }
 });
 
 async function loadSelectedQuiz(filePath) {
     if (!quizCatalog.some(item => item.path === filePath)) return;
     const requestId = ++quizFetchCounter;
     try {
-        const response = await fetch(filePath.split('/').map(encodeURIComponent).join('/'), {cache: 'no-store'});
+        const response = await fetch(filePath.split('/').map(encodeURIComponent).join('/'), { cache: 'no-store' });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         if (requestId !== quizFetchCounter) return;
@@ -266,9 +279,10 @@ function initData(data) {
         }
     }
 
-    // Render cả 2 giao diện
+    // Render các giao diện
     if (quizCompleted) showQuizResult();
     else loadQuizQuestion();
+    initFlashcards(data.questionsList);
     applyFilters();
     showNotice(false);
 }
@@ -287,11 +301,13 @@ function saveQuizProgress() {
 function showNotice(show) {
     const notice = document.getElementById("no-data-notice");
     const quizView = document.getElementById("quiz-view");
+    const flashcardView = document.getElementById("flashcard-view");
     const listView = document.getElementById("list-view");
 
     if (show) {
         notice.classList.remove("hidden");
         quizView.classList.add("hidden");
+        flashcardView.classList.add("hidden");
         listView.classList.add("hidden");
     } else {
         notice.classList.add("hidden");
@@ -302,26 +318,31 @@ function showNotice(show) {
 // Chuyển Tab Giao diện
 function switchView(view) {
     if (!quizData) return;
-    activeView = view;
+    activeView = ['quiz', 'flashcard', 'list'].includes(view) ? view : 'quiz';
 
-    const tabQuiz = document.getElementById("tab-quiz");
-    const tabList = document.getElementById("tab-list");
-    const quizView = document.getElementById("quiz-view");
-    const listView = document.getElementById("list-view");
-    const nextView = view === 'quiz' ? quizView : listView;
+    const tabs = {
+        quiz: document.getElementById("tab-quiz"),
+        flashcard: document.getElementById("tab-flashcard"),
+        list: document.getElementById("tab-list"),
+    };
+    const views = {
+        quiz: document.getElementById("quiz-view"),
+        flashcard: document.getElementById("flashcard-view"),
+        list: document.getElementById("list-view"),
+    };
+    const nextView = views[activeView];
     const entering = nextView.classList.contains('hidden');
 
-    if (view === 'quiz') {
-        tabQuiz.className = "px-3 py-1.5 rounded-md transition bg-brand text-white shadow";
-        tabList.className = "px-3 py-1.5 rounded-md transition text-sky hover:text-white";
-        quizView.classList.remove("hidden");
-        listView.classList.add("hidden");
-    } else {
-        tabList.className = "px-3 py-1.5 rounded-md transition bg-brand text-white shadow";
-        tabQuiz.className = "px-3 py-1.5 rounded-md transition text-sky hover:text-white";
-        listView.classList.remove("hidden");
-        quizView.classList.add("hidden");
+    for (const key of ['quiz', 'flashcard', 'list']) {
+        const isActive = key === activeView;
+        if (tabs[key]) {
+            tabs[key].className = isActive
+                ? "px-3 py-1.5 rounded-md transition bg-brand text-white shadow"
+                : "px-3 py-1.5 rounded-md transition text-sky hover:text-white";
+        }
+        views[key].classList.toggle("hidden", !isActive);
     }
+    if (activeView === 'flashcard') syncFlashcardView();
     if (entering) runUiMotion(nextView, [
         { opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'translateY(0)' },
     ]);
@@ -634,6 +655,7 @@ function toggleBookmark(qId) {
     }
     applyFilters(false);
     updateReviewControls();
+    syncFlashcardView();
     saveQuizProgress();
     if (orderedQuestions[currentQuizIdx]?.id === qId) runUiMotion(document.getElementById('quiz-bookmark-btn'), [
         { transform: 'scale(.85) rotate(-12deg)' },
@@ -681,7 +703,7 @@ function renderPagination(totalItems) {
     prevBtn.className = "px-3 py-1.5 rounded-lg border text-xs font-medium bg-white text-muted hover:bg-softcream disabled:opacity-40";
     prevBtn.disabled = currentPage === 1;
     prevBtn.innerHTML = `<i class="fa-solid fa-chevron-left"></i>`;
-    prevBtn.onclick = () => {currentPage--; renderQuestionList(true);};
+    prevBtn.onclick = () => { currentPage--; renderQuestionList(true); };
     container.appendChild(prevBtn);
 
     // Page numbers
@@ -690,7 +712,7 @@ function renderPagination(totalItems) {
             const pageBtn = document.createElement("button");
             pageBtn.className = `px-3 py-1.5 rounded-lg text-xs font-medium border ${i === currentPage ? 'bg-brand text-white border-brand' : 'bg-white text-muted hover:bg-softcream'}`;
             pageBtn.textContent = i;
-            pageBtn.onclick = () => {currentPage = i; renderQuestionList(true);};
+            pageBtn.onclick = () => { currentPage = i; renderQuestionList(true); };
             container.appendChild(pageBtn);
         } else if (i === currentPage - 2 || i === currentPage + 2) {
             const dots = document.createElement("span");
@@ -705,6 +727,6 @@ function renderPagination(totalItems) {
     nextBtn.className = "px-3 py-1.5 rounded-lg border text-xs font-medium bg-white text-muted hover:bg-softcream disabled:opacity-40";
     nextBtn.disabled = currentPage === totalPages;
     nextBtn.innerHTML = `<i class="fa-solid fa-chevron-right"></i>`;
-    nextBtn.onclick = () => {currentPage++; renderQuestionList(true);};
+    nextBtn.onclick = () => { currentPage++; renderQuestionList(true); };
     container.appendChild(nextBtn);
 }

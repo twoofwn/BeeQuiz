@@ -64,6 +64,7 @@
 [data-theme="dark"] #no-data-notice,
 [data-theme="dark"] .quiz-main-card,
 [data-theme="dark"] #quiz-result-card,
+[data-theme="dark"] #flashcard-result-card,
 [data-theme="dark"] #list-view>div:not(:first-child) {
     box-shadow: 0 10px 35px rgba(0, 0, 0, .28);
 }
@@ -172,4 +173,78 @@
 
 [data-theme="dark"] .custom-scrollbar::-webkit-scrollbar-track {
     background: var(--surface);
+}
+
+/* Flashcard dark theme */
+[data-theme="dark"] .flashcard-filter-btn.is-active {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: #fff !important;
+}
+
+[data-theme="dark"] .flashcard-badge-learning {
+    background: var(--pink-soft);
+    color: #ffa3b6;
+}
+
+[data-theme="dark"] .flashcard-badge-known {
+    background: var(--sky-soft);
+    color: var(--brand-text);
+}
+
+[data-theme="dark"] .flashcard-front {
+    background: linear-gradient(135deg, #2a2f4a 0%, #232b48 100%);
+    border-color: #3d4466;
+}
+
+[data-theme="dark"] .flashcard-back {
+    background: linear-gradient(135deg, #1d3352 0%, #1d2945 100%);
+    border-color: #355480;
+}
+
+[data-theme="dark"] .flashcard-side-front {
+    background: #3b3528;
+    color: #ffd98a;
+}
+
+[data-theme="dark"] .flashcard-side-back {
+    background: #23416b;
+    color: #a9cfff;
+}
+
+[data-theme="dark"] .flashcard-answer-item {
+    background: rgba(20, 26, 46, .68);
+    border-color: #3c679c;
+    color: var(--ink);
+}
+
+[data-theme="dark"] .flashcard-hint kbd {
+    background: var(--surface-soft);
+    border-color: var(--pale);
+}
+
+[data-theme="dark"] .flashcard-rate-learning {
+    background: var(--pink-soft);
+    color: #ffa3b6;
+    border-color: #5d354f;
+}
+
+[data-theme="dark"] .flashcard-rate-learning:hover,
+[data-theme="dark"] .flashcard-rate-learning.is-selected {
+    background: #c84b70;
+    color: #fff;
+    border-color: #df6488;
+}
+
+[data-theme="dark"] .flashcard-rate-known {
+    background: var(--sky-soft);
+    color: var(--brand-text);
+    border-color: #365685;
+}
+
+[data-theme="dark"] .flashcard-rate-known:hover,
+[data-theme="dark"] .flashcard-rate-known.is-selected {
+    background: var(--brand);
+    color: #fff;
+    border-color: var(--sky);
 }

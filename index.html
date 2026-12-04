@@ -6,7 +6,7 @@
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-SMLN2DY3KG"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag() {dataLayer.push(arguments);}
+        function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
 
         gtag('config', 'G-SMLN2DY3KG');
@@ -89,6 +89,10 @@
                     <button id="tab-quiz" data-action="show-quiz"
                         class="px-3 py-1.5 rounded-md transition bg-brand text-white shadow">
                         <i class="fa-solid fa-play mr-1"></i> Làm bài
+                    </button>
+                    <button id="tab-flashcard" data-action="show-flashcard"
+                        class="px-3 py-1.5 rounded-md transition text-sky hover:text-white">
+                        <i class="fa-solid fa-clone mr-1"></i> Thẻ lật
                     </button>
                     <button id="tab-list" data-action="show-list"
                         class="px-3 py-1.5 rounded-md transition text-sky hover:text-white">
@@ -222,7 +226,189 @@
             </div>
         </div>
 
-        <!-- ================= VIEW 2: DANH SÁCH CÂU HỎI & BỘ LỌC ================= -->
+        <!-- ================= VIEW 2: THẺ LẬT (FLASHCARDS) ================= -->
+        <div id="flashcard-view" class="hidden">
+            <div class="max-w-3xl mx-auto">
+                <!-- Thanh lọc bộ thẻ -->
+                <div class="flashcard-filter-bar flex flex-wrap justify-between items-center gap-2 mb-4">
+                    <div class="flex flex-wrap gap-2" role="group" aria-label="Lọc bộ thẻ">
+                        <button id="flashcard-filter-all" type="button" data-action="flashcard-filter-all"
+                            class="subtle-btn flashcard-filter-btn is-active">
+                            Tất cả thẻ (0)
+                        </button>
+                        <button id="flashcard-filter-learning" type="button" data-action="flashcard-filter-learning"
+                            class="subtle-btn flashcard-filter-btn" disabled>
+                            Chưa thuộc (0)
+                        </button>
+                        <button id="flashcard-filter-starred" type="button" data-action="flashcard-filter-starred"
+                            class="subtle-btn flashcard-filter-btn" disabled>
+                            Gắn sao (0)
+                        </button>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" data-action="flashcard-shuffle" class="shuffle-btn"
+                            title="Trộn ngẫu nhiên thứ tự thẻ lật">
+                            <i class="fa-solid fa-shuffle mr-1.5"></i>Trộn thẻ
+                        </button>
+                        <button type="button" data-action="flashcard-reset" class="subtle-btn"
+                            title="Học lại từ thẻ đầu tiên">
+                            <i class="fa-solid fa-rotate-right mr-1.5"></i>Học lại
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Khu vực thẻ đang học -->
+                <div id="flashcard-stage"
+                    class="quiz-main-card bg-white rounded-2xl shadow-md border border-pale p-6 md:p-8">
+                    <div class="quiz-topbar flex flex-wrap justify-between items-center gap-2 mb-4">
+                        <span class="eyebrow"><i class="fa-solid fa-clone mr-2"></i>THẺ GHI NHỚ</span>
+                        <div class="flex items-center gap-2 text-xs font-semibold">
+                            <span id="flashcard-learning-badge"
+                                class="flashcard-badge-learning px-2.5 py-1 rounded-full">Chưa thuộc: 0</span>
+                            <span id="flashcard-known-badge" class="flashcard-badge-known px-2.5 py-1 rounded-full">Đã
+                                thuộc: 0</span>
+                        </div>
+                    </div>
+
+                    <!-- Tiến trình -->
+                    <div class="flex justify-between items-center mb-3 text-sm font-medium text-muted">
+                        <span id="flashcard-progress-text">Thẻ 1 / 10</span>
+                        <span id="flashcard-card-status" class="text-xs font-semibold text-muted"></span>
+                    </div>
+                    <div class="w-full bg-cream rounded-full h-2 mb-6 overflow-hidden">
+                        <div id="flashcard-progress-bar" class="h-2 rounded-full transition-all duration-300"></div>
+                    </div>
+
+                    <!-- 3D Flip Card -->
+                    <div class="flashcard-scene mb-6">
+                        <div id="flashcard-card" class="flashcard-card" role="button" tabindex="0" aria-pressed="false"
+                            aria-label="Nhấn để lật thẻ xem đáp án">
+                            <!-- Mặt trước: Câu hỏi -->
+                            <div class="flashcard-face flashcard-front">
+                                <div class="flex justify-between items-center gap-2 mb-4">
+                                    <div class="flex items-center gap-2">
+                                        <span class="flashcard-side-pill flashcard-side-front">
+                                            <i class="fa-regular fa-circle-question mr-1"></i>Câu hỏi
+                                        </span>
+                                        <span id="flashcard-multi-badge"
+                                            class="hidden text-xs font-semibold px-2.5 py-0.5 rounded-full bg-pink-soft text-pink-dark">
+                                            Nhiều đáp án
+                                        </span>
+                                    </div>
+                                    <button id="flashcard-bookmark-front" type="button" data-action="flashcard-bookmark"
+                                        class="bookmark-btn text-muted-light hover:text-pink text-lg transition"
+                                        aria-pressed="false" aria-label="Gắn sao thẻ này"
+                                        title="Gắn sao thẻ này để học lại">
+                                        <i class="fa-regular fa-star" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="flashcard-body">
+                                    <p id="flashcard-question-text"
+                                        class="text-lg md:text-xl font-semibold text-ink leading-relaxed text-center">
+                                    </p>
+                                </div>
+                                <div class="flashcard-hint text-xs text-muted text-center mt-5">
+                                    <i class="fa-solid fa-hand-pointer mr-1"></i>Nhấn vào thẻ hoặc <kbd>Space</kbd> để
+                                    xem đáp án
+                                </div>
+                            </div>
+
+                            <!-- Mặt sau: Đáp án -->
+                            <div class="flashcard-face flashcard-back">
+                                <div class="flex justify-between items-center gap-2 mb-4">
+                                    <span class="flashcard-side-pill flashcard-side-back">
+                                        <i class="fa-solid fa-circle-check mr-1"></i>Đáp án
+                                    </span>
+                                    <button id="flashcard-bookmark-back" type="button" data-action="flashcard-bookmark"
+                                        class="bookmark-btn text-muted-light hover:text-pink text-lg transition"
+                                        aria-pressed="false" aria-label="Gắn sao thẻ này"
+                                        title="Gắn sao thẻ này để học lại">
+                                        <i class="fa-regular fa-star" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="flashcard-body">
+                                    <div id="flashcard-answer-list" class="w-full space-y-2.5"></div>
+                                    <div id="flashcard-explanation-box"
+                                        class="hidden w-full mt-4 p-3.5 rounded-xl bg-softcream border border-pale text-sm text-left">
+                                        <span class="font-semibold text-ink block mb-1">
+                                            <i class="fa-solid fa-circle-info text-brand mr-1"></i>Giải thích:
+                                        </span>
+                                        <p id="flashcard-explanation-text"
+                                            class="text-muted whitespace-pre-line leading-relaxed"></p>
+                                    </div>
+                                </div>
+                                <div class="flashcard-hint text-xs text-muted text-center mt-5">
+                                    <i class="fa-solid fa-rotate mr-1"></i>Nhấn vào thẻ hoặc <kbd>Space</kbd> để quay
+                                    lại câu hỏi
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nút đánh giá mức độ thuộc (giống Quizlet) -->
+                    <div class="grid grid-cols-2 gap-3 mb-5">
+                        <button id="flashcard-mark-learning" type="button" data-action="flashcard-learning"
+                            class="flashcard-rate-btn flashcard-rate-learning py-2.5 px-4 rounded-xl text-sm font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-xmark"></i>
+                            <span>Chưa thuộc</span>
+                        </button>
+                        <button id="flashcard-mark-known" type="button" data-action="flashcard-known"
+                            class="flashcard-rate-btn flashcard-rate-known py-2.5 px-4 rounded-xl text-sm font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Đã thuộc</span>
+                        </button>
+                    </div>
+
+                    <p class="quiz-shortcuts text-xs text-muted mb-5 text-center">
+                        <kbd>Space</kbd> lật thẻ · <kbd>←</kbd>/<kbd>→</kbd> chuyển thẻ · <kbd>1</kbd> chưa thuộc ·
+                        <kbd>2</kbd> đã thuộc
+                    </p>
+
+                    <!-- Điều hướng thẻ -->
+                    <div class="flex justify-between items-center gap-2 border-t border-pale pt-4">
+                        <button id="flashcard-prev-btn" type="button" data-action="flashcard-prev"
+                            class="px-4 py-2 rounded-lg border border-pale text-muted hover:bg-softcream text-sm font-medium transition disabled:opacity-40">
+                            <i class="fa-solid fa-arrow-left mr-1"></i> Thẻ trước
+                        </button>
+                        <button id="flashcard-flip-btn" type="button" data-action="flashcard-flip"
+                            class="subtle-btn text-sm">
+                            <i class="fa-solid fa-repeat mr-1.5"></i>Lật thẻ
+                        </button>
+                        <button id="flashcard-next-btn" type="button" data-action="flashcard-next"
+                            class="px-5 py-2.5 rounded-lg bg-brand hover:bg-brand-dark text-white text-sm font-medium transition shadow-sm">
+                            Thẻ tiếp <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Màn hình hoàn thành bộ thẻ -->
+                <div id="flashcard-result-card"
+                    class="hidden bg-white rounded-2xl shadow-md border border-pale p-8 max-w-xl mx-auto text-center">
+                    <div
+                        class="w-40 h-40 bg-sky-soft text-brand rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                        <img src="assets/images/bee-celebrate.svg" alt="BeeQuiz">
+                    </div>
+                    <h2 id="flashcard-result-title" class="text-2xl font-bold text-ink mb-2">Hoàn thành lượt lật thẻ!
+                    </h2>
+                    <p id="flashcard-result-summary" class="text-muted mb-6"></p>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <button id="flashcard-study-learning-btn" type="button" data-action="flashcard-filter-learning"
+                            class="hidden bg-brand hover:bg-brand-dark text-white font-medium px-6 py-2.5 rounded-xl transition">
+                            <i class="fa-solid fa-fire mr-1.5"></i>Ôn thẻ chưa thuộc
+                        </button>
+                        <button type="button" data-action="flashcard-reset"
+                            class="bg-cream hover:bg-sky-soft text-ink font-medium px-6 py-2.5 rounded-xl transition border border-pale">
+                            <i class="fa-solid fa-rotate-right mr-1.5"></i>Học lại từ đầu
+                        </button>
+                        <button type="button" data-action="flashcard-shuffle" class="shuffle-btn">
+                            <i class="fa-solid fa-shuffle mr-1.5"></i>Trộn &amp; học lại
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= VIEW 3: DANH SÁCH CÂU HỎI & BỘ LỌC ================= -->
         <div id="list-view" class="hidden space-y-6">
             <div class="flex flex-wrap justify-between items-center gap-3">
                 <div>
@@ -291,6 +477,7 @@
     </main>
 
     <script src="scripts/review.js" defer></script>
+    <script src="scripts/flashcard.js" defer></script>
     <script src="scripts/motion.js" defer></script>
     <script src="scripts/header.js" defer></script>
     <script src="scripts/app.js" defer></script>
