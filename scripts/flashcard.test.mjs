@@ -124,3 +124,35 @@ test('multi-answer question renders all correct answers on the back face', async
     assert.equal(app.node('flashcard-explanation-box').classList.contains('hidden'), true);
 });
 
+test('show-options checkbox toggles full answer choices on the front while keeping only correct answer on the back', async () => {
+    const storage = new Map();
+    const first = visit(storage);
+    await first.start();
+    first.run("switchView('flashcard')");
+
+    // Unchecked by default: front shows only the question.
+    assert.equal(first.node('flashcard-show-options').checked, false);
+    assert.equal(first.node('flashcard-front-options').classList.contains('hidden'), true);
+    assert.equal(first.node('flashcard-front-options').children.length, 0);
+
+    // Checked: front shows all choices (A, B, C), back still shows only the correct answer.
+    first.run('setFlashcardShowOptions(true)');
+    assert.equal(first.node('flashcard-show-options').checked, true);
+    assert.equal(first.node('flashcard-front-options').classList.contains('hidden'), false);
+    assert.equal(first.node('flashcard-front-options').children.length, 3);
+    assert.equal(first.node('flashcard-answer-list').children.length, 1);
+    assert.equal(first.node('flashcard-answer-list').children[0].textContent, 'Correct');
+
+    // Preference persists across reloads.
+    const second = visit(storage);
+    await second.start();
+    assert.equal(second.node('flashcard-show-options').checked, true);
+    assert.equal(second.node('flashcard-front-options').classList.contains('hidden'), false);
+    assert.equal(second.node('flashcard-front-options').children.length, 3);
+
+    // Unchecking hides choices again.
+    second.run('setFlashcardShowOptions(false)');
+    assert.equal(second.node('flashcard-front-options').classList.contains('hidden'), true);
+    assert.equal(second.node('flashcard-front-options').children.length, 0);
+});
+

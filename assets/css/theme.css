@@ -223,6 +223,17 @@
     border-color: var(--pale);
 }
 
+[data-theme="dark"] .flashcard-option-toggle {
+    background: var(--surface-soft);
+    border-color: var(--pale);
+    color: var(--ink);
+}
+
+[data-theme="dark"] .flashcard-option-toggle:hover {
+    background: var(--sky-soft);
+    border-color: var(--sky);
+}
+
 [data-theme="dark"] .flashcard-rate-learning {
     background: var(--pink-soft);
     color: #ffa3b6;

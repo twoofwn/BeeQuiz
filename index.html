@@ -270,10 +270,17 @@
                         </div>
                     </div>
 
-                    <!-- Tiến trình -->
-                    <div class="flex justify-between items-center mb-3 text-sm font-medium text-muted">
-                        <span id="flashcard-progress-text">Thẻ 1 / 10</span>
-                        <span id="flashcard-card-status" class="text-xs font-semibold text-muted"></span>
+                    <!-- Tiến trình & Tùy chọn hiển thị -->
+                    <div class="flex flex-wrap justify-between items-center gap-2 mb-3 text-sm font-medium text-muted">
+                        <div class="flex items-center gap-3">
+                            <span id="flashcard-progress-text">Thẻ 1 / 10</span>
+                            <span id="flashcard-card-status" class="text-xs font-semibold text-muted"></span>
+                        </div>
+                        <label for="flashcard-show-options"
+                            class="flashcard-option-toggle inline-flex items-center gap-2 text-xs font-medium text-ink cursor-pointer select-none">
+                            <input id="flashcard-show-options" type="checkbox" class="flashcard-checkbox">
+                            <span>Hiển thị toàn bộ câu hỏi</span>
+                        </label>
                     </div>
                     <div class="w-full bg-cream rounded-full h-2 mb-6 overflow-hidden">
                         <div id="flashcard-progress-bar" class="h-2 rounded-full transition-all duration-300"></div>
@@ -306,6 +313,8 @@
                                     <p id="flashcard-question-text"
                                         class="text-lg md:text-xl font-semibold text-ink leading-relaxed text-center">
                                     </p>
+                                    <div id="flashcard-front-options" class="hidden w-full mt-5 space-y-2 text-left">
+                                    </div>
                                 </div>
                                 <div class="flashcard-hint text-xs text-muted text-center mt-5">
                                     <i class="fa-solid fa-hand-pointer mr-1"></i>Nhấn vào thẻ hoặc <kbd>Space</kbd> để

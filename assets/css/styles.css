@@ -721,6 +721,32 @@ input:focus-visible {
     font-weight: 600;
 }
 
+.flashcard-option-toggle {
+    padding: 5px 10px;
+    border-radius: 10px;
+    background: #fffbef;
+    border: 1px solid var(--pale);
+    transition: background-color .18s ease, border-color .18s ease;
+}
+
+.flashcard-option-toggle:hover {
+    background: #eff8ff;
+    border-color: var(--sky);
+}
+
+.flashcard-checkbox {
+    width: 15px;
+    height: 15px;
+    accent-color: var(--brand);
+    cursor: pointer;
+}
+
+.flashcard-front-option {
+    color: var(--ink);
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
 .flashcard-rate-learning {
     background: #fff0f2;
     color: #b63860;

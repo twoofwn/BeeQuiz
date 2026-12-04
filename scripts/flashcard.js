@@ -1,4 +1,5 @@
 // Flashcard (Flip Card) View State
+const FLASHCARD_SHOW_OPTIONS_KEY = 'beequiz-flashcard-show-options';
 let flashcardOrder = [];
 let flashcardDeck = [];
 let flashcardIdx = 0;
@@ -6,9 +7,18 @@ let flashcardFlipped = false;
 let flashcardCompleted = false;
 let flashcardFilter = 'all';
 let flashcardStatus = new Map(); // questionId -> 'known' | 'learning'
+let flashcardShowOptions = false;
 
 function bindFlashcardEvents() {
     document.addEventListener('keydown', handleFlashcardShortcut);
+    flashcardShowOptions = readStorageItem(FLASHCARD_SHOW_OPTIONS_KEY) === 'true';
+    const showOptionsToggle = document.getElementById('flashcard-show-options');
+    if (showOptionsToggle) {
+        showOptionsToggle.checked = flashcardShowOptions;
+        showOptionsToggle.addEventListener('change', event => {
+            setFlashcardShowOptions(Boolean(event.target.checked));
+        });
+    }
     const card = document.getElementById('flashcard-card');
     if (card) {
         card.addEventListener('click', event => {
@@ -23,6 +33,14 @@ function bindFlashcardEvents() {
             }
         });
     }
+}
+
+function setFlashcardShowOptions(enabled) {
+    flashcardShowOptions = Boolean(enabled);
+    const showOptionsToggle = document.getElementById('flashcard-show-options');
+    if (showOptionsToggle) showOptionsToggle.checked = flashcardShowOptions;
+    writeStorageItem(FLASHCARD_SHOW_OPTIONS_KEY, String(flashcardShowOptions));
+    renderFlashcard(0);
 }
 
 function initFlashcards(questions) {
@@ -162,9 +180,29 @@ function renderFlashcard(direction = 0) {
     document.getElementById('flashcard-mark-learning')?.classList.toggle('is-selected', currentStatus === 'learning');
     document.getElementById('flashcard-mark-known')?.classList.toggle('is-selected', currentStatus === 'known');
 
-    // Front: Question
-    document.getElementById('flashcard-question-text').textContent = q.content;
+    // Front: Question (+ optional all answer choices)
+    const questionText = document.getElementById('flashcard-question-text');
+    questionText.textContent = q.content;
+    questionText.classList.toggle('text-center', !flashcardShowOptions);
+    questionText.classList.toggle('text-left', flashcardShowOptions);
+    questionText.classList.toggle('w-full', flashcardShowOptions);
     document.getElementById('flashcard-multi-badge')?.classList.toggle('hidden', !isMultiAnswerQuestion(q));
+
+    const frontOptions = document.getElementById('flashcard-front-options');
+    if (frontOptions) {
+        frontOptions.replaceChildren();
+        if (flashcardShowOptions) {
+            frontOptions.classList.remove('hidden');
+            getOrderedAnswers(q).forEach((ans, index) => {
+                const option = document.createElement('p');
+                option.className = 'flashcard-front-option';
+                option.textContent = `${String.fromCharCode(65 + index)}. ${ans.content}`;
+                frontOptions.appendChild(option);
+            });
+        } else {
+            frontOptions.classList.add('hidden');
+        }
+    }
 
     // Back: Correct answer(s) + explanation
     const answerList = document.getElementById('flashcard-answer-list');
