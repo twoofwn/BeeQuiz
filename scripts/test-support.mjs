@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
-const scripts = ['storage.js', 'review.js', 'motion.js', 'header.js', 'app.js'].map(file => readFileSync(new URL(file, import.meta.url), 'utf8'));
+const scripts = ['storage.js', 'review.js', 'flashcard.js', 'motion.js', 'header.js', 'app.js'].map(file => readFileSync(new URL(file, import.meta.url), 'utf8'));
 export const deck = {
     name: 'Test subject',
     questionsList: Array.from({ length: 4 }, (_, id) => ({
@@ -40,7 +40,7 @@ export function visit(storage = new Map(), decks = { 'data/a.json': deck, 'data/
                 if (!selectors.has(selector)) selectors.set(selector, element());
                 return selectors.get(selector);
             },
-            setAttribute() {}, addEventListener() {},
+            setAttribute() { }, addEventListener() { },
         };
     }
     const nodes = new Map();
@@ -52,7 +52,7 @@ export function visit(storage = new Map(), decks = { 'data/a.json': deck, 'data/
     node('filter-bookmark').value = 'all';
     node('subject-dropdown').classList.add('hidden');
     const context = vm.createContext({
-        window: { addEventListener() {} },
+        window: { addEventListener() { } },
         document: {
             addEventListener(type, listener) {
                 if (!documentListeners.has(type)) documentListeners.set(type, []);

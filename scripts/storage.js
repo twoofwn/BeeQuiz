@@ -151,7 +151,7 @@ function loadStudyProgress(path, questions, revisions) {
         return {
             ...main,
             bookmarks: new Set(questions.filter(question => bookmarkIds.has(String(question.id))).map(question => question.id)),
-            activeView: saved.activeView === 'list' ? 'list' : 'quiz',
+            activeView: ['quiz', 'flashcard', 'list'].includes(saved.activeView) ? saved.activeView : 'quiz',
             review,
         };
     } catch {
