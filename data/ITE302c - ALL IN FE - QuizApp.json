@@ -12630,14 +12630,14 @@
         {
           "id": 7226,
           "content": "It's non-interactive",
-          "is_correct": false,
+          "is_correct": true,
           "index_order": 1,
           "question_target_id": 1969
         },
         {
           "id": 7227,
           "content": "It's in a digital format",
-          "is_correct": true,
+          "is_correct": false,
           "index_order": 2,
           "question_target_id": 1969
         },
