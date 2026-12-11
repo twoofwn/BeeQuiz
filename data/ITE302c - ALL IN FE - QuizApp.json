@@ -8519,7 +8519,7 @@
         {
           "id": 6769,
           "content": "Transparency enables human observers to see inside the decision-making process of an AI system.",
-          "is_correct": true,
+          "is_correct": false,
           "index_order": 1,
           "question_target_id": 1855
         },
@@ -8540,7 +8540,7 @@
         {
           "id": 6772,
           "content": "Transparency enables human observers to understand the decision-making process of an AI system.",
-          "is_correct": false,
+          "is_correct": true,
           "index_order": 4,
           "question_target_id": 1855
         }
