@@ -1,0 +1,4795 @@
+{
+  "id": 9902,
+  "name": "AET102c - FE",
+  "subjectTargetId": 99,
+  "questionsList": [
+    {
+      "id": 90001,
+      "content": "Why has Gone With the Wind been widely criticised?",
+      "explanation": "Đáp án đúng: C. It glorified slavery and stereotyped African Americans",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900001,
+          "content": "Its actors were weak",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90001
+        },
+        {
+          "id": 900002,
+          "content": "It was too short",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90001
+        },
+        {
+          "id": 900003,
+          "content": "It glorified slavery and stereotyped African Americans",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90001
+        },
+        {
+          "id": 900004,
+          "content": "Its sound quality was poor",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90001
+        }
+      ]
+    },
+    {
+      "id": 90002,
+      "content": "Who played Mr Yunishi, and in which film?",
+      "explanation": "Đáp án đúng: C. Mickey Rooney, Breakfast at Tiffany's",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900011,
+          "content": "Marlon Brando, The Godfather",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90002
+        },
+        {
+          "id": 900012,
+          "content": "Peter Sellers, Dr. Strangelove",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90002
+        },
+        {
+          "id": 900013,
+          "content": "Mickey Rooney, Breakfast at Tiffany's",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90002
+        },
+        {
+          "id": 900014,
+          "content": "Leonard Nimoy, Star Trek",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90002
+        }
+      ]
+    },
+    {
+      "id": 90003,
+      "content": "When was the novel The Good Earth published?",
+      "explanation": "Đáp án đúng: A. 1933",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900021,
+          "content": "1933",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90003
+        },
+        {
+          "id": 900022,
+          "content": "1932",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90003
+        },
+        {
+          "id": 900023,
+          "content": "1934",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90003
+        },
+        {
+          "id": 900024,
+          "content": "1935",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90003
+        }
+      ]
+    },
+    {
+      "id": 90004,
+      "content": "Why, in Linda Nochlin's analysis, have there been no 'great' women artists?",
+      "explanation": "Đáp án đúng: B. Social institutions and education excluded them",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900031,
+          "content": "Women lack genius",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90004
+        },
+        {
+          "id": 900032,
+          "content": "Social institutions and education excluded them",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90004
+        },
+        {
+          "id": 900033,
+          "content": "Women preferred crafts",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90004
+        },
+        {
+          "id": 900034,
+          "content": "Critics ignore existing masterpieces",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90004
+        }
+      ]
+    },
+    {
+      "id": 90005,
+      "content": "In more recent years, the convention of yellowface has been largely (though not entirely) replaced with another controversial practice: what critics call '......' — generally, the casting of white actors to play traditionally non-white roles (usually without being made up to appear non-white)",
+      "explanation": "Đáp án đúng: C. Whitewashing",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900041,
+          "content": "Yellowwashing",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90005
+        },
+        {
+          "id": 900042,
+          "content": "Blackwashing",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90005
+        },
+        {
+          "id": 900043,
+          "content": "Whitewashing",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90005
+        },
+        {
+          "id": 900044,
+          "content": "Brownwashing",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90005
+        }
+      ]
+    },
+    {
+      "id": 90006,
+      "content": "In which book does Richard Wollheim consider the \"physical-object hypothesis\"?",
+      "explanation": "Đáp án đúng: D. Art and Its Objects",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900051,
+          "content": "Love and Its Objects",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90006
+        },
+        {
+          "id": 900052,
+          "content": "Aesthetics and Its Objects",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90006
+        },
+        {
+          "id": 900053,
+          "content": "Beauty and Its Objects",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90006
+        },
+        {
+          "id": 900054,
+          "content": "Art and Its Objects",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90006
+        }
+      ]
+    },
+    {
+      "id": 90007,
+      "content": "Darren Hudson Hick describes recordings of rock music as usually:",
+      "explanation": "Đáp án đúng: A. assembled from parts of several performances",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900061,
+          "content": "assembled from parts of several performances",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90007
+        },
+        {
+          "id": 900062,
+          "content": "recordings of a single performance",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90007
+        },
+        {
+          "id": 900063,
+          "content": "free of mixing and production",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90007
+        },
+        {
+          "id": 900064,
+          "content": "handwritten by the composer",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90007
+        }
+      ]
+    },
+    {
+      "id": 90008,
+      "content": "Which of Xie He's Six Principles of Chinese painting is traditionally listed first?",
+      "explanation": "Đáp án đúng: D. Spirit resonance (qiyun shengdong)",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900071,
+          "content": "Bone method in the use of the brush",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90008
+        },
+        {
+          "id": 900072,
+          "content": "Correspondence to the object",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90008
+        },
+        {
+          "id": 900073,
+          "content": "Transmission by copying",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90008
+        },
+        {
+          "id": 900074,
+          "content": "Spirit resonance (qiyun shengdong)",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90008
+        }
+      ]
+    },
+    {
+      "id": 90009,
+      "content": "According to Collingwood, the physical art-object ideally serves as a conduit between ______ and the work itself, understood as the artist's internal mental state.",
+      "explanation": "Đáp án đúng: C. the audience",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900081,
+          "content": "the object",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90009
+        },
+        {
+          "id": 900082,
+          "content": "the artist",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90009
+        },
+        {
+          "id": 900083,
+          "content": "the audience",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90009
+        },
+        {
+          "id": 900084,
+          "content": "the world",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90009
+        }
+      ]
+    },
+    {
+      "id": 90010,
+      "content": "Richard Wollheim's 'physical-object hypothesis' is the view that artworks:",
+      "explanation": "Đáp án đúng: A. simply are physical objects",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900091,
+          "content": "simply are physical objects",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90010
+        },
+        {
+          "id": 900092,
+          "content": "are abstract types",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90010
+        },
+        {
+          "id": 900093,
+          "content": "are mental objects",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90010
+        },
+        {
+          "id": 900094,
+          "content": "are action types",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90010
+        }
+      ]
+    },
+    {
+      "id": 90011,
+      "content": "Who produced the most well-known formalist theory of art?",
+      "explanation": "Đáp án đúng: C. Clive Bell",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900101,
+          "content": "Cezanne",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90011
+        },
+        {
+          "id": 900102,
+          "content": "Man Ray",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90011
+        },
+        {
+          "id": 900103,
+          "content": "Clive Bell",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90011
+        },
+        {
+          "id": 900104,
+          "content": "Roger Fry",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90011
+        }
+      ]
+    },
+    {
+      "id": 90012,
+      "content": "After Louis Daguerre's daguerreotype made portraits quick and cheap, painters began to:",
+      "explanation": "Đáp án đúng: A. explore the other possibilities of their art",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900111,
+          "content": "explore the other possibilities of their art",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90012
+        },
+        {
+          "id": 900112,
+          "content": "imitate photographs more precisely",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90012
+        },
+        {
+          "id": 900113,
+          "content": "abandon landscape painting",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90012
+        },
+        {
+          "id": 900114,
+          "content": "return to religious subjects",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90012
+        }
+      ]
+    },
+    {
+      "id": 90013,
+      "content": "What was required for an artist to take part in the 1917 exhibition?",
+      "explanation": "Đáp án đúng: D. Payment of a six-dollar fee",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900121,
+          "content": "Membership of the Society",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90013
+        },
+        {
+          "id": 900122,
+          "content": "Sponsorship by a famous artist",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90013
+        },
+        {
+          "id": 900123,
+          "content": "Approval by an art council",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90013
+        },
+        {
+          "id": 900124,
+          "content": "Payment of a six-dollar fee",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90013
+        }
+      ]
+    },
+    {
+      "id": 90014,
+      "content": "How does Immanuel Kant distinguish fine art from agreeable art?",
+      "explanation": "Đáp án đúng: B. Its pleasure comes from reflective judgement",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900131,
+          "content": "It gives only immediate pleasure",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90014
+        },
+        {
+          "id": 900132,
+          "content": "Its pleasure comes from reflective judgement",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90014
+        },
+        {
+          "id": 900133,
+          "content": "It depends on learned knowledge",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90014
+        },
+        {
+          "id": 900134,
+          "content": "It is not representational",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90014
+        }
+      ]
+    },
+    {
+      "id": 90015,
+      "content": "Who introduced the technique of Pointillism, replacing brush strokes with countless dots of colour?",
+      "explanation": "Đáp án đúng: A. Georges Seurat",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900141,
+          "content": "Georges Seurat",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90015
+        },
+        {
+          "id": 900142,
+          "content": "Claude Monet",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90015
+        },
+        {
+          "id": 900143,
+          "content": "Édouard Manet",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90015
+        },
+        {
+          "id": 900144,
+          "content": "Pablo Picasso",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90015
+        }
+      ]
+    },
+    {
+      "id": 90016,
+      "content": "In 2008, actress Scarlett Johansson released her first studio album, Anywhere I Lay My Head, composed almost entirely of ...cover songs.",
+      "explanation": "Đáp án đúng: B. Tom Waits",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900151,
+          "content": "Rolling Stone",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90016
+        },
+        {
+          "id": 900152,
+          "content": "Tom Waits",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90016
+        },
+        {
+          "id": 900153,
+          "content": "John Lee Hooker",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90016
+        },
+        {
+          "id": 900154,
+          "content": "Johnny Depp",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90016
+        }
+      ]
+    },
+    {
+      "id": 90017,
+      "content": "Jerrold Levinson's 'utterance meaning' is the meaning that:",
+      "explanation": "Đáp án đúng: C. the words convey in context, given their author",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900161,
+          "content": "a reader imagines in their own context",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90017
+        },
+        {
+          "id": 900162,
+          "content": "each word has by linguistic rule",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90017
+        },
+        {
+          "id": 900163,
+          "content": "the words convey in context, given their author",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90017
+        },
+        {
+          "id": 900164,
+          "content": "a reader finds most important",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90017
+        }
+      ]
+    },
+    {
+      "id": 90018,
+      "content": "Unlike Roland Barthes, Roman Ingarden holds that the text:",
+      "explanation": "Đáp án đúng: C. guides reading but leaves spots of indeterminacy",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900171,
+          "content": "has a single correct reading",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90018
+        },
+        {
+          "id": 900172,
+          "content": "must be read historically",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90018
+        },
+        {
+          "id": 900173,
+          "content": "guides reading but leaves spots of indeterminacy",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90018
+        },
+        {
+          "id": 900174,
+          "content": "places no constraint on meaning",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90018
+        }
+      ]
+    },
+    {
+      "id": 90019,
+      "content": "Which approach to interpretation rejects the actual author's intention as the determining factor in a work's meaning and instead focuses primarily on the work itself?",
+      "explanation": "Đáp án đúng: A. Anti-intentionalism",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900181,
+          "content": "Anti-intentionalism",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90019
+        },
+        {
+          "id": 900182,
+          "content": "Romantic intentionalism",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90019
+        },
+        {
+          "id": 900183,
+          "content": "Actual intentionalism",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90019
+        },
+        {
+          "id": 900184,
+          "content": "Intentionalism revisited",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90019
+        }
+      ]
+    },
+    {
+      "id": 90020,
+      "content": "An artist learns to create art by observing great beauty and practicing one's art, says Kant, but what are the aesthetic ideas on which the artist works?",
+      "explanation": "Đáp án đúng: B. Intuition",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900191,
+          "content": "Intelligence",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90020
+        },
+        {
+          "id": 900192,
+          "content": "Intuition",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90020
+        },
+        {
+          "id": 900193,
+          "content": "determinate concepts",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90020
+        },
+        {
+          "id": 900194,
+          "content": "All of these answers.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90020
+        }
+      ]
+    },
+    {
+      "id": 90021,
+      "content": "On Jerrold Levinson's account, defining literary meaning as the utterer's meaning:",
+      "explanation": "Đáp án đúng: C. does not suit classical texts",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900201,
+          "content": "blurs literature and philosophy",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90021
+        },
+        {
+          "id": 900202,
+          "content": "focuses readers on biography",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90021
+        },
+        {
+          "id": 900203,
+          "content": "does not suit classical texts",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90021
+        },
+        {
+          "id": 900204,
+          "content": "removes the autonomy of the text",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90021
+        }
+      ]
+    },
+    {
+      "id": 90022,
+      "content": "Jerrold Levinson's 'appropriate reader' is familiar with:",
+      "explanation": "Đáp án đúng: B. the work's tradition and the author's earlier works",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900211,
+          "content": "the author's private journals",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90022
+        },
+        {
+          "id": 900212,
+          "content": "the work's tradition and the author's earlier works",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90022
+        },
+        {
+          "id": 900213,
+          "content": "modern psychoanalytic theory",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90022
+        },
+        {
+          "id": 900214,
+          "content": "nothing beyond the text",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90022
+        }
+      ]
+    },
+    {
+      "id": 90023,
+      "content": "Jerrold Levinson objects to word-sequence meaning because it:",
+      "explanation": "Đáp án đúng: B. ignores authorship entirely",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900221,
+          "content": "lacks clear rules of language",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90023
+        },
+        {
+          "id": 900222,
+          "content": "ignores authorship entirely",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90023
+        },
+        {
+          "id": 900223,
+          "content": "requires expertise in linguistics",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90023
+        },
+        {
+          "id": 900224,
+          "content": "depends on readers' emotions",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90023
+        }
+      ]
+    },
+    {
+      "id": 90024,
+      "content": "Like the paradox of fiction, the problem of tragedy finds its roots in ancient ...",
+      "explanation": "Đáp án đúng: C. Greece",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900231,
+          "content": "Egypt",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90024
+        },
+        {
+          "id": 900232,
+          "content": "Mesopotamia",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90024
+        },
+        {
+          "id": 900233,
+          "content": "Greece",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90024
+        },
+        {
+          "id": 900234,
+          "content": "China",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90024
+        }
+      ]
+    },
+    {
+      "id": 90025,
+      "content": "What causes the paradox in the novel to arise?",
+      "explanation": "Đáp án đúng: A. A conflict within our beliefs, rather than a conflict between our beliefs and the facts",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900241,
+          "content": "A conflict within our beliefs, rather than a conflict between our beliefs and the facts",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90025
+        },
+        {
+          "id": 900242,
+          "content": "A conflict between fictional events and historical facts",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90025
+        },
+        {
+          "id": 900243,
+          "content": "A failure to understand the difference between fiction and reality",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90025
+        },
+        {
+          "id": 900244,
+          "content": "A lack of emotional engagement with fictional characters",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90025
+        }
+      ]
+    },
+    {
+      "id": 90026,
+      "content": "In 1757, Who published 'Of Tragedy'? an essay looking to further explain how it is that audiences of dramatic tragedies feel pleasure as the direct result of feeling sorrow, terror and anxiety in response to the events depicted onstage",
+      "explanation": "Đáp án đúng: A. David Hume",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900251,
+          "content": "David Hume",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90026
+        },
+        {
+          "id": 900252,
+          "content": "Imanuel Kant",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90026
+        },
+        {
+          "id": 900253,
+          "content": "Plato",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90026
+        },
+        {
+          "id": 900254,
+          "content": "Aristotle",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90026
+        }
+      ]
+    },
+    {
+      "id": 90027,
+      "content": "Guy Sircello's 'behavioural' theory holds that a sonata is sad because it:",
+      "explanation": "Đáp án đúng: B. has a form that resembles sad behaviour",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900261,
+          "content": "makes its listeners sad",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90027
+        },
+        {
+          "id": 900262,
+          "content": "has a form that resembles sad behaviour",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90027
+        },
+        {
+          "id": 900263,
+          "content": "is created in each listener's mind",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90027
+        },
+        {
+          "id": 900264,
+          "content": "bears traces of the composer's inner state",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90027
+        }
+      ]
+    },
+    {
+      "id": 90028,
+      "content": "According to Roger Scruton's statement, some characteristics of the work depend on whose mental and emotional life?",
+      "explanation": "Đáp án đúng: A. the audience",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900271,
+          "content": "the audience",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90028
+        },
+        {
+          "id": 900272,
+          "content": "author",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90028
+        },
+        {
+          "id": 900273,
+          "content": "artist",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90028
+        },
+        {
+          "id": 900274,
+          "content": "None of these answers",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90028
+        }
+      ]
+    },
+    {
+      "id": 90029,
+      "content": "According to Kant, what aesthetic response can nature produce when it inspires a profound sense of awe?",
+      "explanation": "Đáp án đúng: A. The sublime",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900281,
+          "content": "The sublime",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90029
+        },
+        {
+          "id": 900282,
+          "content": "The beauty",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90029
+        },
+        {
+          "id": 900283,
+          "content": "The tragedy",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90029
+        },
+        {
+          "id": 900284,
+          "content": "The ugly",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90029
+        }
+      ]
+    },
+    {
+      "id": 90030,
+      "content": "According to Kant, what kind of aesthetic response can nature produce when it inspires a profound sense of awe?",
+      "explanation": "Đáp án đúng: A. the sublime",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900291,
+          "content": "the sublime",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90030
+        },
+        {
+          "id": 900292,
+          "content": "the agreeable",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90030
+        },
+        {
+          "id": 900293,
+          "content": "the tragic",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90030
+        },
+        {
+          "id": 900294,
+          "content": "the ugly",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90030
+        }
+      ]
+    },
+    {
+      "id": 90031,
+      "content": "What species of fish is affectionately referred to as \"Mr Blobby\" in Hick's discussion?",
+      "explanation": "Đáp án đúng: D. The Blobfish",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900301,
+          "content": "The kingfish",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90031
+        },
+        {
+          "id": 900302,
+          "content": "The Archerfish",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90031
+        },
+        {
+          "id": 900303,
+          "content": "The Hagfish",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90031
+        },
+        {
+          "id": 900304,
+          "content": "The Blobfish",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90031
+        }
+      ]
+    },
+    {
+      "id": 90032,
+      "content": "Why, as Rachel Herz and Trygg Engen explain, are odour-evoked memories unusually emotional?",
+      "explanation": "Đáp án đúng: C. No other sense has such direct contact with emotion and memory",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900311,
+          "content": "Scents go straight to the frontal lobe",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90032
+        },
+        {
+          "id": 900312,
+          "content": "Scents pass through many filters in the brain",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90032
+        },
+        {
+          "id": 900313,
+          "content": "No other sense has such direct contact with emotion and memory",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90032
+        },
+        {
+          "id": 900314,
+          "content": "Smell creates stronger images than sound",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90032
+        }
+      ]
+    },
+    {
+      "id": 90033,
+      "content": "According to Emily Brady, appropriate aesthetic appreciation of nature requires us to ______ well.",
+      "explanation": "Đáp án đúng: C. Imagine",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900321,
+          "content": "Live",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90033
+        },
+        {
+          "id": 900322,
+          "content": "Creative",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90033
+        },
+        {
+          "id": 900323,
+          "content": "Imagine",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90033
+        },
+        {
+          "id": 900324,
+          "content": "Think",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90033
+        }
+      ]
+    },
+    {
+      "id": 90034,
+      "content": "Yuriko Saito traces the aesthetic experience of an aged object to:",
+      "explanation": "Đáp án đúng: B. thoughts and images about its history",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900331,
+          "content": "its market value",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90034
+        },
+        {
+          "id": 900332,
+          "content": "thoughts and images about its history",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90034
+        },
+        {
+          "id": 900333,
+          "content": "its fine materials",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90034
+        },
+        {
+          "id": 900334,
+          "content": "its size and colour",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90034
+        }
+      ]
+    },
+    {
+      "id": 90035,
+      "content": "Kevin Melchionne holds that a room is tidy when it:",
+      "explanation": "Đáp án đúng: A. fits our planned and habitual uses of it",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900341,
+          "content": "fits our planned and habitual uses of it",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90035
+        },
+        {
+          "id": 900342,
+          "content": "contains only clean items",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90035
+        },
+        {
+          "id": 900343,
+          "content": "follows modern design research",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90035
+        },
+        {
+          "id": 900344,
+          "content": "pleases the observer's taste",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90035
+        }
+      ]
+    },
+    {
+      "id": 90036,
+      "content": "During the second and first century BCE, Hellenistic philosophers known as the Stoics took this line of thought a step further, suggesting that the world as a whole was beautiful, regarding nature as both art and ...., the universe as the most perfect work of art.",
+      "explanation": "Đáp án đúng: A. Artist",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900351,
+          "content": "Artist",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90036
+        },
+        {
+          "id": 900352,
+          "content": "Sculptor",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90036
+        },
+        {
+          "id": 900353,
+          "content": "Architect",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90036
+        },
+        {
+          "id": 900354,
+          "content": "Musician",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90036
+        }
+      ]
+    },
+    {
+      "id": 90037,
+      "content": "As Darren Hudson Hick explains, Pythagoras valued music mainly:",
+      "explanation": "Đáp án đúng: D. as insight into the order of nature",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900361,
+          "content": "as an artistic pursuit",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90037
+        },
+        {
+          "id": 900362,
+          "content": "as a human invention",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90037
+        },
+        {
+          "id": 900363,
+          "content": "as a separate philosophical project",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90037
+        },
+        {
+          "id": 900364,
+          "content": "as insight into the order of nature",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90037
+        }
+      ]
+    },
+    {
+      "id": 90038,
+      "content": "Within philosophy, how are 'aesthetics' and 'the philosophy of art' often treated?",
+      "explanation": "Đáp án đúng: B. As interchangeable terms",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900371,
+          "content": "As unrelated fields",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90038
+        },
+        {
+          "id": 900372,
+          "content": "As interchangeable terms",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90038
+        },
+        {
+          "id": 900373,
+          "content": "Aesthetics as a branch of the philosophy of art",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90038
+        },
+        {
+          "id": 900374,
+          "content": "The philosophy of art as a branch of aesthetics",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90038
+        }
+      ]
+    },
+    {
+      "id": 90039,
+      "content": "Why does G. W. F. Hegel place the beauty of art above that of nature?",
+      "explanation": "Đáp án đúng: D. Art is a product of mind and spirit",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900381,
+          "content": "Art imitates nature precisely",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90039
+        },
+        {
+          "id": 900382,
+          "content": "Art appeals mainly to the senses",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90039
+        },
+        {
+          "id": 900383,
+          "content": "Art reflects the beauty of God",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90039
+        },
+        {
+          "id": 900384,
+          "content": "Art is a product of mind and spirit",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90039
+        }
+      ]
+    },
+    {
+      "id": 90040,
+      "content": "Which Japanese garden form uses rocks and raked gravel to evoke landscapes and water?",
+      "explanation": "Đáp án đúng: C. The dry (Zen) garden",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900391,
+          "content": "Bonsai",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90040
+        },
+        {
+          "id": 900392,
+          "content": "Ikebana",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90040
+        },
+        {
+          "id": 900393,
+          "content": "The dry (Zen) garden",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90040
+        },
+        {
+          "id": 900394,
+          "content": "The koi pond",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90040
+        }
+      ]
+    },
+    {
+      "id": 90041,
+      "content": "Baumgarten's notion of the \"aesthetic\" is grounded in sensory experience, particularly which two kinds of experience?",
+      "explanation": "Đáp án đúng: D. Visual — auditory",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900401,
+          "content": "Reading- Writing",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90041
+        },
+        {
+          "id": 900402,
+          "content": "Auditory- Kinesthetic",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90041
+        },
+        {
+          "id": 900403,
+          "content": "Kinesthetic- visual",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90041
+        },
+        {
+          "id": 900404,
+          "content": "Visual — auditory",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90041
+        }
+      ]
+    },
+    {
+      "id": 90042,
+      "content": "Why does Andrew Huddleston deny that a flower has artistic value?",
+      "explanation": "Đáp án đúng: D. It is not the outcome of an artistic project",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900411,
+          "content": "It lacks aesthetic value",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90042
+        },
+        {
+          "id": 900412,
+          "content": "It evokes no emotion",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90042
+        },
+        {
+          "id": 900413,
+          "content": "It conveys no message",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90042
+        },
+        {
+          "id": 900414,
+          "content": "It is not the outcome of an artistic project",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90042
+        }
+      ]
+    },
+    {
+      "id": 90043,
+      "content": "In Plato's early dialogue Hippias Major, Socrates suggests that beauty is that which makes us feel joy through ______.",
+      "explanation": "Đáp án đúng: A. sight and sound",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900421,
+          "content": "sight and sound",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90043
+        },
+        {
+          "id": 900422,
+          "content": "Sight only",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90043
+        },
+        {
+          "id": 900423,
+          "content": "Sound only",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90043
+        },
+        {
+          "id": 900424,
+          "content": "neither sight nor sound",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90043
+        }
+      ]
+    },
+    {
+      "id": 90044,
+      "content": "Why does Frank Sibley hold that description alone cannot settle a work's aesthetic qualities?",
+      "explanation": "Đáp án đúng: A. We must experience the work directly",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900431,
+          "content": "We must experience the work directly",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90044
+        },
+        {
+          "id": 900432,
+          "content": "All qualities depend on context",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90044
+        },
+        {
+          "id": 900433,
+          "content": "Language cannot express emotion",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90044
+        },
+        {
+          "id": 900434,
+          "content": "Everyone has their own vocabulary",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90044
+        }
+      ]
+    },
+    {
+      "id": 90045,
+      "content": "Which art movement was founded by Russian artist Kazimir Malevich?",
+      "explanation": "Đáp án đúng: C. Suprematism",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900441,
+          "content": "Futurism",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90045
+        },
+        {
+          "id": 900442,
+          "content": "Cubism",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90045
+        },
+        {
+          "id": 900443,
+          "content": "Suprematism",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90045
+        },
+        {
+          "id": 900444,
+          "content": "Romanticsm",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90045
+        }
+      ]
+    },
+    {
+      "id": 90046,
+      "content": "On the radical moralist position, the primary basis for evaluating art is:",
+      "explanation": "Đáp án đúng: B. ethical considerations",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900451,
+          "content": "aesthetic considerations",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90046
+        },
+        {
+          "id": 900452,
+          "content": "ethical considerations",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90046
+        },
+        {
+          "id": 900453,
+          "content": "historical context",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90046
+        },
+        {
+          "id": 900454,
+          "content": "popular opinion",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90046
+        }
+      ]
+    },
+    {
+      "id": 90047,
+      "content": "The 'aesthetic censorship' that Richard Shusterman discusses targets works that are objectionable on:",
+      "explanation": "Đáp án đúng: C. aesthetic grounds",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900461,
+          "content": "moral grounds",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90047
+        },
+        {
+          "id": 900462,
+          "content": "political grounds",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90047
+        },
+        {
+          "id": 900463,
+          "content": "aesthetic grounds",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90047
+        },
+        {
+          "id": 900464,
+          "content": "religious grounds",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90047
+        }
+      ]
+    },
+    {
+      "id": 90048,
+      "content": "On Clive Bell's view, when does a work fail to be art?",
+      "explanation": "Đáp án đúng: A. When it fails to evoke aesthetic emotion",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900471,
+          "content": "When it fails to evoke aesthetic emotion",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90048
+        },
+        {
+          "id": 900472,
+          "content": "When it has morally offensive content",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90048
+        },
+        {
+          "id": 900473,
+          "content": "When the public does not value it",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90048
+        },
+        {
+          "id": 900474,
+          "content": "When its maker lacks expertise",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90048
+        }
+      ]
+    },
+    {
+      "id": 90049,
+      "content": "Marco Evaristti divided visitors to Helena into three categories:",
+      "explanation": "Đáp án đúng: B. the idiot, the voyeur and the moralist",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900481,
+          "content": "the artist, the critic and the public",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90049
+        },
+        {
+          "id": 900482,
+          "content": "the idiot, the voyeur and the moralist",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90049
+        },
+        {
+          "id": 900483,
+          "content": "the owner, the buyer and the seller",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90049
+        },
+        {
+          "id": 900484,
+          "content": "the actor, the audience and the director",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90049
+        }
+      ]
+    },
+    {
+      "id": 90050,
+      "content": "In Marvel's 2016 superhero movie Doctor Strange, for example, the part of the Ancient One is played by Tilda Swinton. In the film, the Ancient One is a .... sorcerer, and so it may not be surprising that the actress playing her is white",
+      "explanation": "Đáp án đúng: C. Celtic",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900491,
+          "content": "Tibetan",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90050
+        },
+        {
+          "id": 900492,
+          "content": "Asian",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90050
+        },
+        {
+          "id": 900493,
+          "content": "Celtic",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90050
+        },
+        {
+          "id": 900494,
+          "content": "Greek",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90050
+        }
+      ]
+    },
+    {
+      "id": 90051,
+      "content": "Why did the art critic Alexander Benois describe the Black Square as 'aloof', 'arrogant', and 'ostentatious'?",
+      "explanation": "Đáp án đúng: C. Because of its placement in the exhibition hall.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900501,
+          "content": "Because the painting is just a black square.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90051
+        },
+        {
+          "id": 900502,
+          "content": "Because it is the most representative painting of Suprematism.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90051
+        },
+        {
+          "id": 900503,
+          "content": "Because of its placement in the exhibition hall.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90051
+        },
+        {
+          "id": 900504,
+          "content": "Because Black Square is significant for the innovation in Russian art.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90051
+        }
+      ]
+    },
+    {
+      "id": 90052,
+      "content": "According to Bicknell, what is the respectful attitude that performers and audiences should have when playing or listening to blues music?",
+      "explanation": "Đáp án đúng: C. Focus on the song's significance to the audience",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900511,
+          "content": "Focus on musical technique.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90052
+        },
+        {
+          "id": 900512,
+          "content": "Focus on the performer's emotions.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90052
+        },
+        {
+          "id": 900513,
+          "content": "Focus on the song's significance to the audience",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90052
+        },
+        {
+          "id": 900514,
+          "content": "Focus on the history of blues music.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90052
+        }
+      ]
+    },
+    {
+      "id": 90053,
+      "content": "Collingwood's view seems to avoid the perplexities of ....objects: there is not a type with multiple tokens, and some strange relation between them. Rather, each printing of a book, copy of a film or print of a photograph is simply something that offers the same access to the work itself.",
+      "explanation": "Đáp án đúng: B. Abstract",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900521,
+          "content": "Romantic",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90053
+        },
+        {
+          "id": 900522,
+          "content": "Abstract",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90053
+        },
+        {
+          "id": 900523,
+          "content": "Popular",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90053
+        },
+        {
+          "id": 900524,
+          "content": "Mini",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90053
+        }
+      ]
+    },
+    {
+      "id": 90054,
+      "content": "What does the Blobfish eat?",
+      "explanation": "Đáp án đúng: C. Organic matter particles",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900531,
+          "content": "Algae",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90054
+        },
+        {
+          "id": 900532,
+          "content": "Small fish",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90054
+        },
+        {
+          "id": 900533,
+          "content": "Organic matter particles",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90054
+        },
+        {
+          "id": 900534,
+          "content": "Aquatic plants",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90054
+        }
+      ]
+    },
+    {
+      "id": 90055,
+      "content": "What sparked a renewed interest in natural aesthetics in philosophy after a period of neglect?",
+      "explanation": "Đáp án đúng: A. The publication of R. W. Hepburn's influential article, \"Contemporary Aesthetics and the Neglect of Natural Beauty.\"",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900541,
+          "content": "The publication of R. W. Hepburn's influential article, \"Contemporary Aesthetics and the Neglect of Natural Beauty.\"",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90055
+        },
+        {
+          "id": 900542,
+          "content": "The rise of the fine arts.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90055
+        },
+        {
+          "id": 900543,
+          "content": "Immanuel Kant's prioritization of natural beauty over artistic beauty.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90055
+        },
+        {
+          "id": 900544,
+          "content": "G.W.F. Hegel's reversal of priorities, valuing artistic beauty over natural beauty.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90055
+        }
+      ]
+    },
+    {
+      "id": 90056,
+      "content": "What is one characteristic often used to describe Tom Waits's albums?",
+      "explanation": "Đáp án đúng: C. Varied levels of accessibility, ranging from commercially friendly to highly eclectic",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900551,
+          "content": "Mainstream appeal and radio-friendliness",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90056
+        },
+        {
+          "id": 900552,
+          "content": "Smooth and polished production quality",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90056
+        },
+        {
+          "id": 900553,
+          "content": "Varied levels of accessibility, ranging from commercially friendly to highly eclectic",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90056
+        },
+        {
+          "id": 900554,
+          "content": "Traditional and conventional songwriting structures",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90056
+        }
+      ]
+    },
+    {
+      "id": 90057,
+      "content": "The upshot of the Romantic view, what does the artwork represent?",
+      "explanation": "Đáp án đúng: C. Artworks embody something that exists within the artist - something that, because we lack his sort of genius, we depend on the artist to communicate to us.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900561,
+          "content": "The artwork represents something that exists in social life - but this can only be felt by the artist.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90057
+        },
+        {
+          "id": 900562,
+          "content": "Artworks embody something that exists within the audience - something we perceive thanks to the artist.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90057
+        },
+        {
+          "id": 900563,
+          "content": "Artworks embody something that exists within the artist - something that, because we lack his sort of genius, we depend on the artist to communicate to us.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90057
+        },
+        {
+          "id": 900564,
+          "content": "None of these answers.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90057
+        }
+      ]
+    },
+    {
+      "id": 90058,
+      "content": "Schaper argues that first-order beliefs are about our........, and that second-order beliefs are about the world of the .........",
+      "explanation": "Đáp án đúng: A. world, story",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900571,
+          "content": "world, story",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90058
+        },
+        {
+          "id": 900572,
+          "content": "story, world",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90058
+        },
+        {
+          "id": 900573,
+          "content": "None of the answer",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90058
+        },
+        {
+          "id": 900574,
+          "content": "world, life",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90058
+        }
+      ]
+    },
+    {
+      "id": 90059,
+      "content": "Schaper suggests that the term 'suspension of disbelief' is actually a misnomer and that when dealing with fictional narratives, what are we to do?",
+      "explanation": "Đáp án đúng: A. we do not suspend or put aside any beliefs; rather, we compound beliefs.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900581,
+          "content": "we do not suspend or put aside any beliefs; rather, we compound beliefs.",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90059
+        },
+        {
+          "id": 900582,
+          "content": "we suspend or dismiss all beliefs",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90059
+        },
+        {
+          "id": 900583,
+          "content": "we suspend or put aside any beliefs; rather, we compound beliefs.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90059
+        },
+        {
+          "id": 900584,
+          "content": "None of the above",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90059
+        }
+      ]
+    },
+    {
+      "id": 90060,
+      "content": "\"Catharsis\" is...",
+      "explanation": "Đáp án đúng: A. a phenomenon was called by Aristotle allows us to vent and so purge our emotions of pity and fear",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900591,
+          "content": "a phenomenon was called by Aristotle allows us to vent and so purge our emotions of pity and fear",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90060
+        },
+        {
+          "id": 900592,
+          "content": "a phenomenon was called by Baumgarten allows us to vent and so purge our emotions of pity and fear",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90060
+        },
+        {
+          "id": 900593,
+          "content": "a phenomenon was called by Plato allows us to vent and so purge our emotions of pity and fear",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90060
+        },
+        {
+          "id": 900594,
+          "content": "a phenomenon was called by Kant allows us to vent and so purge our emotions of pity and fear",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90060
+        }
+      ]
+    },
+    {
+      "id": 90061,
+      "content": "Marsilio Ficino, argued that beauty could be found not only in the relations between things - ..., ... - but also in their ...",
+      "explanation": "Đáp án đúng: B. Order- proportion- harmony- brilliance",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900601,
+          "content": "Order- proportion- harmony",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90061
+        },
+        {
+          "id": 900602,
+          "content": "Order- proportion- harmony- brilliance",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90061
+        },
+        {
+          "id": 900603,
+          "content": "Brilliance- Harmony- order",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90061
+        },
+        {
+          "id": 900604,
+          "content": "Proportion- Harmony- Brilliance",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90061
+        }
+      ]
+    },
+    {
+      "id": 90062,
+      "content": "Shaftesbury argues: What is the \"inward eye\"?",
+      "explanation": "Đáp án đúng: A. This 'inward eye' applies to both the ethical and the aesthetic, distinguishing harmony and proportion from their opposites in both arenas.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900611,
+          "content": "This 'inward eye' applies to both the ethical and the aesthetic, distinguishing harmony and proportion from their opposites in both arenas.",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90062
+        },
+        {
+          "id": 900612,
+          "content": "This 'inward eye' applies to both the beauty and the aesthetic, distinguishing harmony and proportion from their opposites in both arenas.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90062
+        },
+        {
+          "id": 900613,
+          "content": "This 'inward eye' applies to both the ethical and the emotion, distinguishing harmony and proportion from their opposites in both arenas.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90062
+        },
+        {
+          "id": 900614,
+          "content": "None of these answer.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90062
+        }
+      ]
+    },
+    {
+      "id": 90063,
+      "content": "According to Anne Eaton, why is it 'naive' or 'mischievous' to remove the special position of the artist or critic from the equation?",
+      "explanation": "Đáp án đúng: B. Because it would perpetuate the 'default' dominant position in history, historically assigned to men and women corresponding roles.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900621,
+          "content": "Because it would make art meaningless.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90063
+        },
+        {
+          "id": 900622,
+          "content": "Because it would perpetuate the 'default' dominant position in history, historically assigned to men and women corresponding roles.",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90063
+        },
+        {
+          "id": 900623,
+          "content": "Because it would make art apolitical.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90063
+        },
+        {
+          "id": 900624,
+          "content": "Because it would make art amoral.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90063
+        }
+      ]
+    },
+    {
+      "id": 90064,
+      "content": "Which statement is correct about Marcel Duchamp's artwork Fountain?",
+      "explanation": "Đáp án đúng: D. Fountain was rejected by the Society of Independent Artists at the 1917 exhibition.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900631,
+          "content": "Fountain was exhibited at the 1917 exhibition of the Society of Independent Artists in New York.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90064
+        },
+        {
+          "id": 900632,
+          "content": "Fountain is considered the most famous artwork of the 20th century.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90064
+        },
+        {
+          "id": 900633,
+          "content": "Fountain is Marcel Duchamp's first Readymade artwork.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90064
+        },
+        {
+          "id": 900634,
+          "content": "Fountain was rejected by the Society of Independent Artists at the 1917 exhibition.",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90064
+        }
+      ]
+    },
+    {
+      "id": 90065,
+      "content": "Originally installed in Denmark's Trapholt Art Museum, ..... consists of ten water-filled Moulinex-Optiblend 2000 blenders, each containing a live goldfish",
+      "explanation": "Đáp án đúng: B. Helena",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900641,
+          "content": "Maria",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90065
+        },
+        {
+          "id": 900642,
+          "content": "Helena",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90065
+        },
+        {
+          "id": 900643,
+          "content": "Anna",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90065
+        },
+        {
+          "id": 900644,
+          "content": "Karla",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90065
+        }
+      ]
+    },
+    {
+      "id": 90066,
+      "content": "What is the primary prediction of the scenario \"a major social network company becoming the first social credit provider\"?",
+      "explanation": "Đáp án đúng: B. The company bases mortgage rates, loan approvals, and credit access on deep data collected by its social platform. It takes into consideration the credit histories of your close friends and family, locations you have visited, and it uses semantic analysis of messages and photos to indicate whether you are generally happy, angry, anxious, or depressed. All this data can affect what financial opportunities you have in your future.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900651,
+          "content": "The service evaluates a person's suitability for workplace, cultures, and stress levels using their public social media posts and their likes. Algorithms can identify individuals who are likely suffering from various mental illnesses, from depression to sociopathy.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90066
+        },
+        {
+          "id": 900652,
+          "content": "The company bases mortgage rates, loan approvals, and credit access on deep data collected by its social platform. It takes into consideration the credit histories of your close friends and family, locations you have visited, and it uses semantic analysis of messages and photos to indicate whether you are generally happy, angry, anxious, or depressed. All this data can affect what financial opportunities you have in your future.",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90066
+        },
+        {
+          "id": 900653,
+          "content": "Many of these drones are fitted with cameras and other sensors to collect data as they fly over neighborhoods, providing an additional revenue stream for shippers and merchants. Individuals who opt for free unlimited drone delivery consent to the collection of data from their homes and their yards.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90066
+        },
+        {
+          "id": 900654,
+          "content": "These actions include doxxing, revenge porn, swatting, social media harassment, vandalism, and even violence. With one tap, you can pay someone else to act on your anger, your frustration, or your hate. Smart contracts pay out the bounties immediately in untraceable cryptocurrencies upon proof of completed action.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90066
+        }
+      ]
+    },
+    {
+      "id": 90067,
+      "content": "Regarding the interpretation of a work, what is the point of 'critical nihilism'?",
+      "explanation": "Đáp án đúng: A. There are no correct interpretations of the work - because no work really means any particular thing.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900661,
+          "content": "There are no correct interpretations of the work - because no work really means any particular thing.",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90067
+        },
+        {
+          "id": 900662,
+          "content": "There is only one truly correct explanation.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90067
+        },
+        {
+          "id": 900663,
+          "content": "There are many correct explanations.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90067
+        },
+        {
+          "id": 900664,
+          "content": "None of these answers",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90067
+        }
+      ]
+    },
+    {
+      "id": 90068,
+      "content": "According to the anti-intentionalist perspective of Wimsatt and Beardsley, which interpretation of the film \"Plan 9 from Outer Space\" is correct?",
+      "explanation": "Đáp án đúng: B. The interpretation that best fits the artwork.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900671,
+          "content": "The interpretation intended by the author.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90068
+        },
+        {
+          "id": 900672,
+          "content": "The interpretation that best fits the artwork.",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90068
+        },
+        {
+          "id": 900673,
+          "content": "The interpretation agreed upon by film critics.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90068
+        },
+        {
+          "id": 900674,
+          "content": "The interpretation that makes the film successful.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90068
+        }
+      ]
+    },
+    {
+      "id": 90069,
+      "content": "You were well aware that 'In the Gloaming' was a fictional story when you started reading it. So who are you sad about? It seems thoroughly irrational to be sad about someone who you are fully aware never existed. In recent years, what is this problem called? and was reintroduced by British philosopher Colin Radford.",
+      "explanation": "Đáp án đúng: A. 'paradox of fiction'",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900681,
+          "content": "'paradox of fiction'",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 90069
+        },
+        {
+          "id": 900682,
+          "content": "'the tragedy of the novel'",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90069
+        },
+        {
+          "id": 900683,
+          "content": "'Literal Interpretation'",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90069
+        },
+        {
+          "id": 900684,
+          "content": "'Realism in Art'",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90069
+        }
+      ]
+    },
+    {
+      "id": 90070,
+      "content": "The claim \"Last Leaf\" is a song about death according to Krausz's theory, is it correct?",
+      "explanation": "Đáp án đúng: C. Cannot be determined, because the meaning of the work is not predetermined.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900691,
+          "content": "True, because it adds to the meaning of the work.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90070
+        },
+        {
+          "id": 900692,
+          "content": "False, because it changes the meaning of the work.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90070
+        },
+        {
+          "id": 900693,
+          "content": "Cannot be determined, because the meaning of the work is not predetermined.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90070
+        },
+        {
+          "id": 900694,
+          "content": "Depends on the context.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90070
+        }
+      ]
+    },
+    {
+      "id": 90071,
+      "content": "Emily Brady suggests, allow for aesthetic revelation - the realization of aesthetic truths. However, for such appreciation to be appropriate, it must be both disinterested and of proper depth. As Brady puts it, we must ... well.",
+      "explanation": "Đáp án đúng: C. Imagine",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900701,
+          "content": "Live",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90071
+        },
+        {
+          "id": 900702,
+          "content": "Creative",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90071
+        },
+        {
+          "id": 900703,
+          "content": "Imagine",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90071
+        },
+        {
+          "id": 900704,
+          "content": "Think",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90071
+        }
+      ]
+    },
+    {
+      "id": 90072,
+      "content": "What is the key difference between Aristotle's view on beauty and the views of his predecessors?",
+      "explanation": "Đáp án đúng: D. He rejects the Pythagorean connection of beauty to mathematics.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900711,
+          "content": "He believes beauty is based on objective qualities, not subjective experience.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90072
+        },
+        {
+          "id": 900712,
+          "content": "He emphasizes the importance of moderation in achieving beauty.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90072
+        },
+        {
+          "id": 900713,
+          "content": "He defines beauty solely in terms of size and order.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90072
+        },
+        {
+          "id": 900714,
+          "content": "He rejects the Pythagorean connection of beauty to mathematics.",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90072
+        }
+      ]
+    },
+    {
+      "id": 90073,
+      "content": "...praised the imitative arts for their imitation and contends that all of us are born both with the instinct to imitate and the instinct to enjoy works of imitation.",
+      "explanation": "Đáp án đúng: D. Aristotle",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900721,
+          "content": "Heraklitus",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90073
+        },
+        {
+          "id": 900722,
+          "content": "Socrates",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90073
+        },
+        {
+          "id": 900723,
+          "content": "Plato",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90073
+        },
+        {
+          "id": 900724,
+          "content": "Aristotle",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90073
+        }
+      ]
+    },
+    {
+      "id": 90074,
+      "content": "According to Ronald W. Hepburn, why are philosophers indifferent to natural beauty?",
+      "explanation": "Đáp án đúng: D. Natural beauty is not suitable for aesthetic studies.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900731,
+          "content": "Natural beauty is not important.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90074
+        },
+        {
+          "id": 900732,
+          "content": "Natural beauty cannot be explained.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90074
+        },
+        {
+          "id": 900733,
+          "content": "Natural beauty is not as beautiful as art.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90074
+        },
+        {
+          "id": 900734,
+          "content": "Natural beauty is not suitable for aesthetic studies.",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90074
+        }
+      ]
+    },
+    {
+      "id": 90075,
+      "content": "The ancient Greek philosopher Pythagoras believed that beauty arose from mathematical harmony, order and regularity. In this way, Pythagoras and his followers did not distinguish between ...",
+      "explanation": "Đáp án đúng: C. the beauty of art and the beauty of nature",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900741,
+          "content": "the beauty of nature",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90075
+        },
+        {
+          "id": 900742,
+          "content": "the beauty of art",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90075
+        },
+        {
+          "id": 900743,
+          "content": "the beauty of art and the beauty of nature",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90075
+        },
+        {
+          "id": 900744,
+          "content": "the beauty of harmony and the beauty of morality",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90075
+        }
+      ]
+    },
+    {
+      "id": 90076,
+      "content": "According to Clive Bell, what is art?",
+      "explanation": "Đáp án đúng: B. It is something that evokes aesthetic emotions.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900751,
+          "content": "It is a means to achieve a beautiful spiritual state.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90076
+        },
+        {
+          "id": 900752,
+          "content": "It is something that evokes aesthetic emotions.",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 90076
+        },
+        {
+          "id": 900753,
+          "content": "It is a human activity that brings moral benefits.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90076
+        },
+        {
+          "id": 900754,
+          "content": "All of the above answers are correct.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90076
+        }
+      ]
+    },
+    {
+      "id": 90077,
+      "content": "According to Tom Leddy, what roles do \"superficial aesthetic qualities\" like tidiness or messiness play? Is tidiness or messiness a criterion for evaluating whether a work is art or non-art?",
+      "explanation": "Đáp án đúng: C. They are important parts of our aesthetic experience, applicable to both artistic and non-artistic environments.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900761,
+          "content": "They are unimportant parts of our aesthetic experience.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90077
+        },
+        {
+          "id": 900762,
+          "content": "They are important parts of our aesthetic experience, but only applicable to the artistic environment.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90077
+        },
+        {
+          "id": 900763,
+          "content": "They are important parts of our aesthetic experience, applicable to both artistic and non-artistic environments.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90077
+        },
+        {
+          "id": 900764,
+          "content": "They are important parts of our aesthetic experience, but only applicable to non-artistic environments.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90077
+        }
+      ]
+    },
+    {
+      "id": 90078,
+      "content": "According to which view is the meaning of a work of art primarily determined by?",
+      "explanation": "Đáp án đúng: D. All three factors above",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900771,
+          "content": "The author's intention",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90078
+        },
+        {
+          "id": 900772,
+          "content": "The content of the work",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90078
+        },
+        {
+          "id": 900773,
+          "content": "The reader",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90078
+        },
+        {
+          "id": 900774,
+          "content": "All three factors above",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90078
+        }
+      ]
+    },
+    {
+      "id": 90079,
+      "content": "When we practice futures thinking methods, they can help you build SEVEN key strengths. One of the strengths is Empathy. Which of the following best describes Empathy in terms of futures thinking?",
+      "explanation": "Đáp án đúng: D. You have a strong awareness of the hopes and fears of others. You pay close attention to how any future could affect different groups of people and communities differently.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900781,
+          "content": "You transcend traditional ideas, and invent new possibilities. You can imagine things that don't exist today or have never happened before",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90079
+        },
+        {
+          "id": 900782,
+          "content": "You anticipate hard to see possibilities that others can't or won't see. You don't get blindsided by the future. You see it coming.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90079
+        },
+        {
+          "id": 900783,
+          "content": "You accept that things can be different than they are now, that virtually anything can change. This is the opposite of having a fixed or a stuck mindset.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90079
+        },
+        {
+          "id": 900784,
+          "content": "You have a strong awareness of the hopes and fears of others. You pay close attention to how any future could affect different groups of people and communities differently.",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90079
+        }
+      ]
+    },
+    {
+      "id": 90080,
+      "content": "Walton argues that, in almost all cases, one of the latter .....conditions will trump the others. It would be strange, for instance, to suggest that a work belongs to a category with which its artist was unfamiliar.",
+      "explanation": "Đáp án đúng: D. Four",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900791,
+          "content": "One",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90080
+        },
+        {
+          "id": 900792,
+          "content": "Two",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90080
+        },
+        {
+          "id": 900793,
+          "content": "Three",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90080
+        },
+        {
+          "id": 900794,
+          "content": "Four",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90080
+        }
+      ]
+    },
+    {
+      "id": 90081,
+      "content": "Why is the audience, as well as Ion himself, overcome with emotion during the recitation of the Trojan War stories, even though the events took place centuries ago and everyone already knows the outcome?",
+      "explanation": "Đáp án đúng: C. The events of the Trojan War hold intrinsic emotional power that transcends time and familiarity.",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900801,
+          "content": "The audience is unfamiliar with the story, creating suspense and surprise.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90081
+        },
+        {
+          "id": 900802,
+          "content": "Ion's emotional portrayal adds a new perspective to the well-known story.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90081
+        },
+        {
+          "id": 900803,
+          "content": "The events of the Trojan War hold intrinsic emotional power that transcends time and familiarity.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 90081
+        },
+        {
+          "id": 900804,
+          "content": "Socrates suggests that Ion is not actually emotional; it's a theatrical performance.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 90081
+        }
+      ]
+    },
+    {
+      "id": 90082,
+      "content": "On Susan Feagin's view, we can distinguish between 'direct responses' and '..... responses'.",
+      "explanation": "Đáp án đúng: D. Meta-",
+      "quizTargetId": 9001,
+      "answersList": [
+        {
+          "id": 900811,
+          "content": "Alpha-",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 90082
+        },
+        {
+          "id": 900812,
+          "content": "Beta-",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 90082
+        },
+        {
+          "id": 900813,
+          "content": "Gama-",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 90082
+        },
+        {
+          "id": 900814,
+          "content": "Meta-",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 90082
+        }
+      ]
+    },
+    {
+      "id": 990101,
+      "content": "In Plato's early dialogue Hippias Major, Socrates suggests that beauty is that which makes us feel joy through _______.",
+      "explanation": "Đáp án đúng: A\nGiải thích: Trong đối thoại Hippias Major của Plato, Socrates đề xuất cái đẹp là thứ mang lại niềm vui qua thị giác và thính giác.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901011,
+          "content": "sight and sound",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990101
+        },
+        {
+          "id": 9901012,
+          "content": "Sight only",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990101
+        },
+        {
+          "id": 9901013,
+          "content": "Sound only",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990101
+        },
+        {
+          "id": 9901014,
+          "content": "neither sight nor sound",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990101
+        }
+      ]
+    },
+    {
+      "id": 990109,
+      "content": "In 1932, who published novel The Good Earth, the sprawling story of a Chinese farmer, his new wife and their family in early twentieth-century revolutionary China?",
+      "explanation": "Đáp án đúng: A\nGiải thích: Tiểu thuyết The Good Earth (Đất Lành) xuất bản năm 1932 là tác phẩm nổi tiếng của nhà văn Pearl S. Buck.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901091,
+          "content": "Pearl S. Buck",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990109
+        },
+        {
+          "id": 9901092,
+          "content": "Anna May Wong",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990109
+        },
+        {
+          "id": 9901093,
+          "content": "Sidney Franklin",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990109
+        },
+        {
+          "id": 9901094,
+          "content": "J.K. Rowling",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990109
+        }
+      ]
+    },
+    {
+      "id": 990112,
+      "content": "Which theory does Berys Gaut challenge in his essay 'Interpreting the Arts: The Patchwork Theory'?",
+      "explanation": "Đáp án đúng: A\nGiải thích: Trong bài viết về thuyết chắp vá (Patchwork Theory), Berys Gaut phản bác lý thuyết diễn giải toàn cục (Global theory of interpretation).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901121,
+          "content": "Global theory of interpretation",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990112
+        },
+        {
+          "id": 9901122,
+          "content": "Intentionalist theory",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990112
+        },
+        {
+          "id": 9901123,
+          "content": "Anti-intentionalist theory",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990112
+        },
+        {
+          "id": 9901124,
+          "content": "Hypothetical intentionalist theory",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990112
+        }
+      ]
+    },
+    {
+      "id": 990144,
+      "content": "How is Tom Waits's music often perceived by both critics and fellow musicians?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Âm nhạc của Tom Waits thường được giới phê bình và đồng nghiệp nhìn nhận như những bài hát phiêu lưu và nhạc Halloween, kết hợp giữa truyền thống và sự đổi mới.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901441,
+          "content": "As strictly adhering to traditional musical styles and conventions",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990144
+        },
+        {
+          "id": 9901442,
+          "content": "As predominantly blues ballads or sea shanties, reflecting his diverse influences",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990144
+        },
+        {
+          "id": 9901443,
+          "content": "As adventure songs and Halloween music, combining tradition with innovation",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990144
+        },
+        {
+          "id": 9901444,
+          "content": "As exclusively belonging to a cult following, without broader appeal",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990144
+        }
+      ]
+    },
+    {
+      "id": 990146,
+      "content": "Interpretation in art refers to the attribution of meaning to a work. ... What aestheticism maintains that a work's meaning is entirely determined by linguistic and literary conventions, thereby rejecting the relevance of the author's intention?",
+      "explanation": "Đáp án đúng: A\nGiải thích: Chủ nghĩa chống ý đồ (Anti-intentionalism) cho rằng ý nghĩa của tác phẩm hoàn toàn được quyết định bởi các quy ước ngôn ngữ và văn học, bác bỏ vai trò ý đồ của tác giả.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901461,
+          "content": "Anti-intentionalism",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990146
+        },
+        {
+          "id": 9901462,
+          "content": "The Romantics",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990146
+        },
+        {
+          "id": 9901463,
+          "content": "Post-structuralism",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990146
+        },
+        {
+          "id": 9901464,
+          "content": "Intentionalism revisited",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990146
+        }
+      ]
+    },
+    {
+      "id": 990147,
+      "content": "In the anti-intentionalist perspective, what is the \"correct\" interpretation of a work of art?",
+      "explanation": "Đáp án đúng: B\nGiải thích: Theo quan điểm chống ý đồ (anti-intentionalist), không có cách diễn giải nào là \"đúng\" duy nhất.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901471,
+          "content": "The interpretation intended by the author.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990147
+        },
+        {
+          "id": 9901472,
+          "content": "There is no interpretation that is \"correct\"",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990147
+        },
+        {
+          "id": 9901473,
+          "content": "The interpretation by critics.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990147
+        },
+        {
+          "id": 9901474,
+          "content": "The interpretation that best fits the artwork.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990147
+        }
+      ]
+    },
+    {
+      "id": 990148,
+      "content": "How is Tom Waits's music often described?",
+      "explanation": "Đáp án đúng: D\nGiải thích: Âm nhạc của Tom Waits thường được mô tả là hoặc dễ tiếp cận, hoặc rất khó tiếp cận.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901481,
+          "content": "Accessible and market-friendly",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990148
+        },
+        {
+          "id": 9901482,
+          "content": "Smooth and melodious",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990148
+        },
+        {
+          "id": 9901483,
+          "content": "Hard to listen to and incomprehensible",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990148
+        },
+        {
+          "id": 9901484,
+          "content": "Either accessible or very difficult to access",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990148
+        }
+      ]
+    },
+    {
+      "id": 990149,
+      "content": "According to Levinson, who is the \"appropriate\" reader to interpret a literary work?",
+      "explanation": "Đáp án đúng: D\nGiải thích: Theo Levinson, người đọc \"phù hợp\" cần có kiến thức về truyền thống văn học, quen thuộc với các tác phẩm khác của tác giả và hiểu biết về hình ảnh công chúng của tác giả.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901491,
+          "content": "The reader with knowledge of the literary tradition to which the work belongs.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990149
+        },
+        {
+          "id": 9901492,
+          "content": "The reader familiar with other works by the author.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990149
+        },
+        {
+          "id": 9901493,
+          "content": "The reader knowledgeable about the public persona of the author.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990149
+        },
+        {
+          "id": 9901494,
+          "content": "All of the above.",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990149
+        }
+      ]
+    },
+    {
+      "id": 990151,
+      "content": "Fill in the blank with the correct words:\nSchaper argues that first-order beliefs are about our.........., and that second-order beliefs are about the world of the ...........",
+      "explanation": "Đáp án đúng: A\nGiải thích: Schaper lập luận rằng niềm tin bậc một là về thế giới của chúng ta (world), và niềm tin bậc hai là về thế giới của câu chuyện (story).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901511,
+          "content": "world, story",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990151
+        },
+        {
+          "id": 9901512,
+          "content": "story, world",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990151
+        },
+        {
+          "id": 9901513,
+          "content": "None of the answer",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990151
+        },
+        {
+          "id": 9901514,
+          "content": "world, life",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990151
+        }
+      ]
+    },
+    {
+      "id": 990152,
+      "content": "Fill in the blank with the correct words:\nIt seems reasonable, to describe a piece of music as '........' just in case it excites listeners, a film as '...........' just in case it frightens viewers, or a landscape painting as '...........' only if it calms those who look at it.",
+      "explanation": "Đáp án đúng: A\nGiải thích: Các tính từ tương ứng với các động từ gây hứng thú (excites -> exciting), làm sợ hãi (frightens -> scary), và làm dịu/bình tĩnh (calms -> calming).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901521,
+          "content": "exciting, scary, calming",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990152
+        },
+        {
+          "id": 9901522,
+          "content": "happy, sad, calming",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990152
+        },
+        {
+          "id": 9901523,
+          "content": "happy, scary, thrilling",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990152
+        },
+        {
+          "id": 9901524,
+          "content": "exciting, scary, thrilling",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990152
+        }
+      ]
+    },
+    {
+      "id": 990153,
+      "content": "In his 1973 review of the film, critic Roger Ebert gave The Exorcist four out of ... stars, calling it 'one of the best movies of its type ever made'",
+      "explanation": "Đáp án đúng: D\nGiải thích: Nhà phê bình Roger Ebert đã chấm bộ phim The Exorcist 4 trên 4 sao (four out of 4 stars).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901531,
+          "content": "1",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990153
+        },
+        {
+          "id": 9901532,
+          "content": "2",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990153
+        },
+        {
+          "id": 9901533,
+          "content": "3",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990153
+        },
+        {
+          "id": 9901534,
+          "content": "4",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990153
+        }
+      ]
+    },
+    {
+      "id": 990154,
+      "content": "What is \"Baker-Miller pink\" supposed to represent?",
+      "explanation": "Đáp án đúng: A\nGiải thích: Màu hồng Baker-Miller (Baker-Miller pink) được cho là đại diện cho màu sắc \"êm dịu\" ('calm' colour) giúp giảm căng thẳng và hung hăng.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901541,
+          "content": "'calm' colour",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990154
+        },
+        {
+          "id": 9901542,
+          "content": "'creative' colour",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990154
+        },
+        {
+          "id": 9901543,
+          "content": "'dynamic' colour",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990154
+        },
+        {
+          "id": 9901544,
+          "content": "'romantic' colour",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990154
+        }
+      ]
+    },
+    {
+      "id": 990156,
+      "content": "According to critic Daniel Durchholz, how was Tom Waits's singing voice developed?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Nhà phê bình Daniel Durchholz nổi tiếng đã mô tả giọng hát của Tom Waits như thể được 'ngâm trong thùng rượu bourbon, treo trong lò hun khói và bị xe cán qua'.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901561,
+          "content": "Through extensive vocal training and classical techniques",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990156
+        },
+        {
+          "id": 9901562,
+          "content": "By performing in smoky bars and clubs for many years",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990156
+        },
+        {
+          "id": 9901563,
+          "content": "By soaking his voice in a vat of bourbon, leaving it in a smokehouse, and running it over with a car",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990156
+        },
+        {
+          "id": 9901564,
+          "content": "Through a combination of natural talent and professional coaching",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990156
+        }
+      ]
+    },
+    {
+      "id": 990157,
+      "content": "In ..., First and Last, a catalogue of 219 of Evans's 20,000 photographs, was published",
+      "explanation": "Đáp án đúng: A\nGiải thích: Cuốn sách ảnh 'First and Last' tập hợp 219 bức ảnh của Walker Evans được xuất bản vào năm 1978.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901571,
+          "content": "1978",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990157
+        },
+        {
+          "id": 9901572,
+          "content": "1979",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990157
+        },
+        {
+          "id": 9901573,
+          "content": "1980",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990157
+        },
+        {
+          "id": 9901574,
+          "content": "1981",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990157
+        }
+      ]
+    },
+    {
+      "id": 990158,
+      "content": "What do 'feminist art' and the aesthetics of Black people have in common?",
+      "explanation": "Đáp án đúng: D\nGiải thích: Cả nghệ thuật nữ quyền và thẩm mỹ của người da đen đều thách thức những giả định truyền thống về bản chất của nghệ thuật và cái đẹp nghệ thuật.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901581,
+          "content": "No commonality",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990158
+        },
+        {
+          "id": 9901582,
+          "content": "Both focus on the beauty of the human body.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990158
+        },
+        {
+          "id": 9901583,
+          "content": "Both are created by Black women.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990158
+        },
+        {
+          "id": 9901584,
+          "content": "Both challenge the assumptions about the nature of art and artistic beauty.",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990158
+        }
+      ]
+    },
+    {
+      "id": 990161,
+      "content": "According to contextualists, what is the main difference between an original work of art and a derivative work?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Theo chủ nghĩa ngữ cảnh (contextualism), sự khác biệt chính giữa tác phẩm gốc và tác phẩm phái sinh nằm ở điều kiện sáng tạo (bối cảnh ra đời) của tác phẩm.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901611,
+          "content": "The value of the artwork.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990161
+        },
+        {
+          "id": 9901612,
+          "content": "The reputation of the author.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990161
+        },
+        {
+          "id": 9901613,
+          "content": "The creative conditions of the artwork.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990161
+        },
+        {
+          "id": 9901614,
+          "content": "The aesthetic properties of the artwork.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990161
+        }
+      ]
+    },
+    {
+      "id": 990165,
+      "content": "According to Torquato Tasso, where does the beauty of art originate from?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Theo Torquato Tasso, cái đẹp của nghệ thuật bắt nguồn từ sự bắt chước trực tiếp cái đẹp của tự nhiên.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901651,
+          "content": "The creative ability of humans.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990165
+        },
+        {
+          "id": 9901652,
+          "content": "The techniques and tools of the artist.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990165
+        },
+        {
+          "id": 9901653,
+          "content": "Direct imitation of the beauty of nature.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990165
+        },
+        {
+          "id": 9901654,
+          "content": "Religious belief and spirituality.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990165
+        }
+      ]
+    },
+    {
+      "id": 990166,
+      "content": "Anthony Ashley Cooper,3rd Earl of Shaftesbury said: \"The painting and the music invite us to do what we would seldom do in ordinary life - pay attention only to what we are ...., and ignore everything else.\"",
+      "explanation": "Đáp án đúng: C\nGiải thích: Shaftesbury cho rằng hội họa và âm nhạc mời gọi chúng ta chỉ chú ý vào những gì ta đang nhìn hoặc nghe (seeing or hearing) và bỏ qua mọi thứ khác.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901661,
+          "content": "Tasting or touching",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990166
+        },
+        {
+          "id": 9901662,
+          "content": "Looking or smelling",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990166
+        },
+        {
+          "id": 9901663,
+          "content": "seeing or hearing",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990166
+        },
+        {
+          "id": 9901664,
+          "content": "Loving or understanding",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990166
+        }
+      ]
+    },
+    {
+      "id": 990167,
+      "content": "According to Berys Gaut, intentionalist critics like Hirsch and anti-intentionalist critics like Wimsatt and Beardsley are trying to do?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Theo Berys Gaut, cả các nhà phê bình theo chủ nghĩa ý định (như Hirsch) và phản ý định (như Wimsatt và Beardsley) đều đang cố gắng tìm kiếm một lý thuyết phổ quát về sự diễn giải (universal theory of interpretation).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901671,
+          "content": "Explaining the meaning of a work of art.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990167
+        },
+        {
+          "id": 9901672,
+          "content": "Analysis of various aspects of interpretation",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990167
+        },
+        {
+          "id": 9901673,
+          "content": "To find a universal theory of interpretation",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990167
+        },
+        {
+          "id": 9901674,
+          "content": "Evaluating the value of a work of art",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990167
+        }
+      ]
+    },
+    {
+      "id": 990168,
+      "content": "We looked at David Hume's theory of taste, in which he argues that the critic's job is to distance himself from his own sentimentality, to overcome his own prejudices and to become, as much as possible, a 'man in ...'",
+      "explanation": "Đáp án đúng: C\nGiải thích: Trong lý thuyết về thị hiếu của David Hume, nhà phê bình cần gạt bỏ định kiến cá nhân để trở thành một 'người nói chung' (a 'man in general').",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901681,
+          "content": "Special",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990168
+        },
+        {
+          "id": 9901682,
+          "content": "Normal",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990168
+        },
+        {
+          "id": 9901683,
+          "content": "General",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990168
+        },
+        {
+          "id": 9901684,
+          "content": "Loyal",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990168
+        }
+      ]
+    },
+    {
+      "id": 990169,
+      "content": "According to Virginia Woolf, what is necessary for a woman to be able to write?",
+      "explanation": "Đáp án đúng: D\nGiải thích: Theo Virginia Woolf (trong tác phẩm 'A Room of One's Own'), để phụ nữ có thể viết lách, họ cần có tiền bạc, một căn phòng riêng và trình độ học vấn.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901691,
+          "content": "Natural talent.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990169
+        },
+        {
+          "id": 9901692,
+          "content": "Formal education.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990169
+        },
+        {
+          "id": 9901693,
+          "content": "Natural talent and formal education.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990169
+        },
+        {
+          "id": 9901694,
+          "content": "Money, a room of one's own, and educational attainment.",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990169
+        }
+      ]
+    },
+    {
+      "id": 990170,
+      "content": "\"Mr Blobby\" was awarded what title by the Ugly Animal Preservation Society in 2013?",
+      "explanation": "Đáp án đúng: B\nGiải thích: Năm 2013, cá giọt nước \"Mr Blobby\" được Hiệp hội Bảo tồn Động vật Xấu xí bình chọn là loài vật xấu xí nhất (\"The best at being ugly\").",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901701,
+          "content": "Most beautiful in the world",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990170
+        },
+        {
+          "id": 9901702,
+          "content": "The best at being ugly.",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990170
+        },
+        {
+          "id": 9901703,
+          "content": "The most intelligent",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990170
+        },
+        {
+          "id": 9901704,
+          "content": "The fiercest",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990170
+        }
+      ]
+    },
+    {
+      "id": 990171,
+      "content": "How did Louis Daguerre influence the artistic views of the 19th century?",
+      "explanation": "Đáp án đúng: A\nGiải thích: Phát minh ra kỹ thuật chụp ảnh (daguerreotype) của Louis Daguerre đã tạo ra một cuộc cách mạng trong lịch sử hội họa thế kỷ 19.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901711,
+          "content": "Triggered a revolution in the history of painting",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990171
+        },
+        {
+          "id": 9901712,
+          "content": "Affirmed art's departure from imitation",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990171
+        },
+        {
+          "id": 9901713,
+          "content": "Introduced a definition of art",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990171
+        },
+        {
+          "id": 9901714,
+          "content": "Changed the perception of expression in art",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990171
+        }
+      ]
+    },
+    {
+      "id": 990172,
+      "content": "How many versions of 'Institutional Theory of Art' that produced by George Dickie?",
+      "explanation": "Đáp án đúng: B\nGiải thích: George Dickie đã đưa ra 2 phiên bản của Thuyết Thể chế về Nghệ thuật (phiên bản đầu năm 1974 và phiên bản sửa đổi năm 1984).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901721,
+          "content": "1",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990172
+        },
+        {
+          "id": 9901722,
+          "content": "2",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990172
+        },
+        {
+          "id": 9901723,
+          "content": "3",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990172
+        },
+        {
+          "id": 9901724,
+          "content": "4",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990172
+        }
+      ]
+    },
+    {
+      "id": 990175,
+      "content": "Affectionately named 'Mr Blobby', the 285mm specimen was caught off the coast of New Zealand in 2003 by the crew of the RV Tangaroa, a deep-water scientific research vessel, named for the Māori god of the sea. Name of fish in this text?",
+      "explanation": "Đáp án đúng: D\nGiải thích: Mẫu vật có biệt danh \"Mr Blobby\" được tàu nghiên cứu RV Tangaroa bắt được ngoài khơi New Zealand năm 2003 chính là cá giọt nước (The Blobfish).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901751,
+          "content": "The kingfish",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990175
+        },
+        {
+          "id": 9901752,
+          "content": "The Archerfish",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990175
+        },
+        {
+          "id": 9901753,
+          "content": "The Hagfish",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990175
+        },
+        {
+          "id": 9901754,
+          "content": "The Blobfish",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990175
+        }
+      ]
+    },
+    {
+      "id": 990176,
+      "content": "Following the Impressionists in the late nineteenth century were the....., a loose collection of painters variously inspired by the Impressionists",
+      "explanation": "Đáp án đúng: B\nGiải thích: Tiếp nối trường phái Ấn tượng (Impressionists) vào cuối thế kỷ 19 là các họa sĩ Hậu Ấn tượng (Post-Impressionists).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901761,
+          "content": "Fauvism",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990176
+        },
+        {
+          "id": 9901762,
+          "content": "Post-Impressionists",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990176
+        },
+        {
+          "id": 9901763,
+          "content": "Expressionism",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990176
+        },
+        {
+          "id": 9901764,
+          "content": "Cubism",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990176
+        }
+      ]
+    },
+    {
+      "id": 990177,
+      "content": "In 2001, Michael Mandiberg scanned the same photographs from First and Last and posted them to his website, AfterSherrieLevine.com. If you visit the site, you can print out a high-resolution copy of the image originally taken by Evans - now titled ... (AfterSherrieLevine.com/2.jpg) - along with a certificate of authenticity",
+      "explanation": "Đáp án đúng: A\nGiải thích: Tác phẩm gốc của Walker Evans được Sherrie Levine chụp lại với tên \"After Walker Evans: 4\", và Michael Mandiberg tiếp tục scan lại tác phẩm này.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901771,
+          "content": "After Walker Evans: 4",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990177
+        },
+        {
+          "id": 9901772,
+          "content": "Untitled",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990177
+        },
+        {
+          "id": 9901773,
+          "content": "Alabama Tenant Farmer Wife",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990177
+        },
+        {
+          "id": 9901774,
+          "content": "After Sherrie Levine",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990177
+        }
+      ]
+    },
+    {
+      "id": 990181,
+      "content": "Fill in the blank with the correct words:\n...praised the imitative arts for their imitation and contends that all of us are born both with the instinct to imitate and the instinct to enjoy works of imitation.",
+      "explanation": "Đáp án đúng: D\nGiải thích: Trong tác phẩm \"Nghệ thuật thơ ca\" (Poetics), Aristotle ca ngợi nghệ thuật mô phỏng (mimesis) và cho rằng con người sinh ra đã có bản năng mô phỏng và thích thú với các tác phẩm mô phỏng.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901811,
+          "content": "Heraklitus",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990181
+        },
+        {
+          "id": 9901812,
+          "content": "Socrates",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990181
+        },
+        {
+          "id": 9901813,
+          "content": "Plato",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990181
+        },
+        {
+          "id": 9901814,
+          "content": "Aristotle",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990181
+        }
+      ]
+    },
+    {
+      "id": 990183,
+      "content": "Poetry, including theatre, allows us to vent and so purge our emotions of pity and fear, a phenomenon Aristotle called ......",
+      "explanation": "Đáp án đúng: D\nGiải thích: Hiện tượng giải tỏa và thanh lọc các cảm xúc thương cảm và sợ hãi thông qua thơ ca và kịch được Aristotle gọi là Catharsis (sự thanh lọc).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901831,
+          "content": "Comedy",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990183
+        },
+        {
+          "id": 9901832,
+          "content": "Tragedy",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990183
+        },
+        {
+          "id": 9901833,
+          "content": "Beauty",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990183
+        },
+        {
+          "id": 9901834,
+          "content": "Catharsis",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990183
+        }
+      ]
+    },
+    {
+      "id": 990184,
+      "content": "..., a painting style characterized by its visible brush strokes, its emphasis on light and its attempts to portray movement.",
+      "explanation": "Đáp án đúng: D\nGiải thích: Trường phái Ấn tượng (Impressionism) nổi bật với các nét cọ rõ ràng, chú trọng ánh sáng và nỗ lực khắc họa sự chuyển động.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901841,
+          "content": "Pop art",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990184
+        },
+        {
+          "id": 9901842,
+          "content": "Cubism",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990184
+        },
+        {
+          "id": 9901843,
+          "content": "Abstractionism",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990184
+        },
+        {
+          "id": 9901844,
+          "content": "Impressionism",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990184
+        }
+      ]
+    },
+    {
+      "id": 990185,
+      "content": "Who was the first to mention the term \"Aesthetic\" in the history?",
+      "explanation": "Đáp án đúng: B\nGiải thích: Alexander Baumgarten là người đầu tiên đặt ra và sử dụng thuật ngữ 'Aesthetic' (Mỹ học) vào năm 1735.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901851,
+          "content": "I. Kant",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990185
+        },
+        {
+          "id": 9901852,
+          "content": "A. Baumgarten",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990185
+        },
+        {
+          "id": 9901853,
+          "content": "Hegel",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990185
+        },
+        {
+          "id": 9901854,
+          "content": "Hume",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990185
+        }
+      ]
+    },
+    {
+      "id": 990186,
+      "content": "According to George Dickie, what factor constitutes a work of art?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Theo thuyết thể chế nghệ thuật của George Dickie, một tác phẩm được coi là nghệ thuật khi được giới nghệ thuật (art world) công nhận.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901861,
+          "content": "Aesthetics",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990186
+        },
+        {
+          "id": 9901862,
+          "content": "Ideas",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990186
+        },
+        {
+          "id": 9901863,
+          "content": "The recognition by the art world.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990186
+        },
+        {
+          "id": 9901864,
+          "content": "The material value of the artwork.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990186
+        }
+      ]
+    },
+    {
+      "id": 990187,
+      "content": "In 1981, ... re-photographed a number of the images in First and Last, including Evans's Alabama Tenant Farmer Wife - a portrait of Allie Mae Burroughs - titling her 're-photograph' of Evans's iconic image After Walker Evans: 4.",
+      "explanation": "Đáp án đúng: C\nGiải thích: Sherrie Levine là nghệ sĩ nổi tiếng với loạt tác phẩm chụp lại ảnh của Walker Evans vào năm 1981, tiêu biểu là 'After Walker Evans: 4'.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901871,
+          "content": "Walker Evans",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990187
+        },
+        {
+          "id": 9901872,
+          "content": "James Agee",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990187
+        },
+        {
+          "id": 9901873,
+          "content": "Sherrie Levine",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990187
+        },
+        {
+          "id": 9901874,
+          "content": "Michael Mandiberg",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990187
+        }
+      ]
+    },
+    {
+      "id": 990188,
+      "content": "Which book is authored by Clive Bell?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Clive Bell là tác giả của cuốn sách 'Art' (xuất bản năm 1914), nơi ông trình bày khái niệm hình thức có ý nghĩa (significant form).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901881,
+          "content": "The Role of Theory in Aesthetics",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990188
+        },
+        {
+          "id": 9901882,
+          "content": "The Principles of Art",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990188
+        },
+        {
+          "id": 9901883,
+          "content": "Art",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990188
+        },
+        {
+          "id": 9901884,
+          "content": "Institutional Theory of Art",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990188
+        }
+      ]
+    },
+    {
+      "id": 990190,
+      "content": "In 2006, Lucasfilm announced that, in creating the 1997 Special Edition, it had to permanently alter the original negatives for the ... version of Star Wars.",
+      "explanation": "Đáp án đúng: A\nGiải thích: Lucasfilm đã chỉnh sửa vĩnh viễn các cuộn phim âm bản gốc của phiên bản Star Wars phát hành năm 1977.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901901,
+          "content": "1977",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990190
+        },
+        {
+          "id": 9901902,
+          "content": "1978",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990190
+        },
+        {
+          "id": 9901903,
+          "content": "1979",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990190
+        },
+        {
+          "id": 9901904,
+          "content": "1980",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990190
+        }
+      ]
+    },
+    {
+      "id": 990191,
+      "content": "Who stated: \"An artwork is something created with the purpose of providing others with the satisfaction of aesthetic pleasure\"?",
+      "explanation": "Đáp án đúng: A\nGiải thích: Monroe Beardsley định nghĩa tác phẩm nghệ thuật là thứ được tạo ra nhằm mang lại sự thỏa mãn về khoái cảm thẩm mỹ cho người khác.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901911,
+          "content": "Monroe Beardsley",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990191
+        },
+        {
+          "id": 9901912,
+          "content": "Oswald Hanfling",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990191
+        },
+        {
+          "id": 9901913,
+          "content": "George Schlesinger",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990191
+        },
+        {
+          "id": 9901914,
+          "content": "Richard Lind",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990191
+        }
+      ]
+    },
+    {
+      "id": 990192,
+      "content": "In the eighteenth century, however, the practice of landscape design turned to the '....' style, an idealized version of wild nature, with properties looking on the one hand natural and accidentally placed, and, on the other hand, polished.",
+      "explanation": "Đáp án đúng: B\nGiải thích: Vào thế kỷ 18, nghệ thuật thiết kế cảnh quan chuyển sang phong cách vườn Anh (English garden), mô phỏng thiên nhiên hoang dã một cách lý tưởng hóa.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901921,
+          "content": "France garden",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990192
+        },
+        {
+          "id": 9901922,
+          "content": "English garden",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990192
+        },
+        {
+          "id": 9901923,
+          "content": "Spanish garden",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990192
+        },
+        {
+          "id": 9901924,
+          "content": "Italia garden",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990192
+        }
+      ]
+    },
+    {
+      "id": 990193,
+      "content": "During the ...... period, Christian philosophers worked to meld the philosophical principles of the classical period with the tenets of Christianity",
+      "explanation": "Đáp án đúng: D\nGiải thích: Trong thời kỳ Trung cổ (Medieval), các triết gia Cơ đốc giáo đã kết hợp các nguyên lý triết học cổ đại với giáo lý Cơ đốc giáo.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901931,
+          "content": "Rococo",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990193
+        },
+        {
+          "id": 9901932,
+          "content": "Baroque",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990193
+        },
+        {
+          "id": 9901933,
+          "content": "Renaissance",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990193
+        },
+        {
+          "id": 9901934,
+          "content": "Medieval",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990193
+        }
+      ]
+    },
+    {
+      "id": 990194,
+      "content": "According to Berleant, what is the most important factor in evaluating the aesthetics of the living environment?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Theo Arnold Berleant, yếu tố quan trọng nhất trong thẩm mỹ môi trường sống là cách con người tương tác và gắn kết với môi trường đó.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901941,
+          "content": "The natural beauty of the environment.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990194
+        },
+        {
+          "id": 9901942,
+          "content": "The extent of human intervention in the environment.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990194
+        },
+        {
+          "id": 9901943,
+          "content": "How humans interact with the environment.",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990194
+        },
+        {
+          "id": 9901944,
+          "content": "The economic value of the environment.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990194
+        }
+      ]
+    },
+    {
+      "id": 990195,
+      "content": "Nature, Kant contends, can also give rise to feelings of ..... - what we might think of as a pronounced awe: where something is sublime, it is quite literally awesome.",
+      "explanation": "Đáp án đúng: A\nGiải thích: Kant cho rằng thiên nhiên có thể khơi dậy cảm giác về cái cao cả (the sublime), tạo nên sự kính sợ sâu sắc.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901951,
+          "content": "the sublime",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990195
+        },
+        {
+          "id": 9901952,
+          "content": "the beauty",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990195
+        },
+        {
+          "id": 9901953,
+          "content": "the tragedy",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990195
+        },
+        {
+          "id": 9901954,
+          "content": "the ugly",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990195
+        }
+      ]
+    },
+    {
+      "id": 990197,
+      "content": "\"Mr Blobby\" is typically found at what depth below the ocean surface?",
+      "explanation": "Đáp án đúng: C\nGiải thích: Cá giọt nước ('Mr Blobby') thường được tìm thấy ở độ sâu khoảng 1.000 mét dưới mặt biển.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901971,
+          "content": "10 meters",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990197
+        },
+        {
+          "id": 9901972,
+          "content": "100 meters",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990197
+        },
+        {
+          "id": 9901973,
+          "content": "1,000 meters",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990197
+        },
+        {
+          "id": 9901974,
+          "content": "10,000 meters",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990197
+        }
+      ]
+    },
+    {
+      "id": 990198,
+      "content": "Fill in the blank with the correct words:\n\"Catharsis\" is...",
+      "explanation": "Đáp án đúng: A\nGiải thích: Aristotle là người đưa ra khái niệm 'Catharsis' (thanh lọc) trong tác phẩm Nghệ thuật thơ ca (Poetics), chỉ việc giải tỏa cảm xúc thương cảm và sợ hãi.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901981,
+          "content": "a phenomenon was called by Aristotle allows us to vent and so purge our emotions of pity and fear",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990198
+        },
+        {
+          "id": 9901982,
+          "content": "a phenomenon was called by Baumgarten allows us to vent and so purge our emotions of pity and fear",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990198
+        },
+        {
+          "id": 9901983,
+          "content": "a phenomenon was called by Plato allows us to vent and so purge our emotions of pity and fear",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990198
+        },
+        {
+          "id": 9901984,
+          "content": "a phenomenon was called by Kant allows us to vent and so purge our emotions of pity and fear",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990198
+        }
+      ]
+    },
+    {
+      "id": 990199,
+      "content": "Fill in the blank with the correct words:\nMarsilio Ficino, argued that beauty could be found not only in the relations between things - ..., ... - but also in their ...",
+      "explanation": "Đáp án đúng: D\nGiải thích: Marsilio Ficino cho rằng cái đẹp không chỉ nằm ở mối quan hệ giữa các sự vật (tỷ lệ - proportion, hài hòa - harmony) mà còn ở sự rực rỡ (brilliance) của chúng.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9901991,
+          "content": "Order- proportion- harmony",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990199
+        },
+        {
+          "id": 9901992,
+          "content": "Order- proportion- harmony- brilliance",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990199
+        },
+        {
+          "id": 9901993,
+          "content": "Brilliance- Harmony- order",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990199
+        },
+        {
+          "id": 9901994,
+          "content": "Proportion- Harmony- Brilliance",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990199
+        }
+      ]
+    },
+    {
+      "id": 990200,
+      "content": "Fill in the blank with the correct words:\nSt Thomas Aquinas, the most influential philosopher of the ... period.",
+      "explanation": "Đáp án đúng: B\nGiải thích: Thánh Thomas Aquinas là triết gia có ảnh hưởng lớn nhất của thời kỳ Trung cổ (Medieval).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9902001,
+          "content": "Ancient",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990200
+        },
+        {
+          "id": 9902002,
+          "content": "Medieval",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990200
+        },
+        {
+          "id": 9902003,
+          "content": "Renaissance",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990200
+        },
+        {
+          "id": 9902004,
+          "content": "Romantic",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990200
+        }
+      ]
+    },
+    {
+      "id": 990201,
+      "content": "........, for one, has challenged Budd's claim that to value something as art is to value it non-instrumentally.",
+      "explanation": "Đáp án đúng: D\nGiải thích: Robert Stecker đã phản biện quan điểm của Malcolm Budd rằng việc đánh giá một tác phẩm nghệ thuật là đánh giá phi công cụ.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9902011,
+          "content": "Malcolm Budd",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990201
+        },
+        {
+          "id": 9902012,
+          "content": "Joel Feinberg",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990201
+        },
+        {
+          "id": 9902013,
+          "content": "Monroe Beardsley",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990201
+        },
+        {
+          "id": 9902014,
+          "content": "Robert Stecker",
+          "is_correct": true,
+          "index_order": 3,
+          "question_target_id": 990201
+        }
+      ]
+    },
+    {
+      "id": 990202,
+      "content": "Russian artist Kasimir Malevich outgrew the movement he himself had founded, and created its successor, ....",
+      "explanation": "Đáp án đúng: C\nGiải thích: Họa sĩ người Nga Kazimir Malevich là người sáng lập trường phái Chủ nghĩa tối thượng (Suprematism).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9902021,
+          "content": "Futurism",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990202
+        },
+        {
+          "id": 9902022,
+          "content": "Cubism",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990202
+        },
+        {
+          "id": 9902023,
+          "content": "Suprematism",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990202
+        },
+        {
+          "id": 9902024,
+          "content": "Romanticism",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990202
+        }
+      ]
+    },
+    {
+      "id": 990203,
+      "content": "In the eighteenth century, who argued that beauty would be found in 'uniformity amidst variety' ?",
+      "explanation": "Đáp án đúng: B\nGiải thích: Vào thế kỷ 18, Francis Hutcheson lập luận rằng cái đẹp được tìm thấy trong 'sự thống nhất giữa muôn vàn đa dạng' (uniformity amidst variety).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9902031,
+          "content": "Imanuel Kant",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990203
+        },
+        {
+          "id": 9902032,
+          "content": "Francis Hutcheson",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990203
+        },
+        {
+          "id": 9902033,
+          "content": "Marsilio Ficino",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990203
+        },
+        {
+          "id": 9902034,
+          "content": "St Thomas Aquinas",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990203
+        }
+      ]
+    },
+    {
+      "id": 990204,
+      "content": "Fill the blank:\nThe most important thing, according to Pettit, to experience a work of art is ...",
+      "explanation": "Đáp án đúng: B\nGiải thích: Theo Philip Pettit, điều quan trọng nhất để trải nghiệm một tác phẩm nghệ thuật là trải nghiệm nó trong những điều kiện thích hợp.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9902041,
+          "content": "Understanding the author and the artwork.",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990204
+        },
+        {
+          "id": 9902042,
+          "content": "Experiencing the artwork under suitable conditions.",
+          "is_correct": true,
+          "index_order": 1,
+          "question_target_id": 990204
+        },
+        {
+          "id": 9902043,
+          "content": "Having knowledge about art.",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990204
+        },
+        {
+          "id": 9902044,
+          "content": "Having well-functioning senses.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990204
+        }
+      ]
+    },
+    {
+      "id": 990205,
+      "content": "In his dialogue the Laws, Plato suggests that beauty is found in certain ..., ... and ...",
+      "explanation": "Đáp án đúng: C\nGiải thích: Trong đối thoại Laws (Luật pháp), Plato cho rằng cái đẹp nằm ở trật tự (order), tỷ lệ (proportions) và tính đều đặn (regularity).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9902051,
+          "content": "Order- Regularity",
+          "is_correct": false,
+          "index_order": 0,
+          "question_target_id": 990205
+        },
+        {
+          "id": 9902052,
+          "content": "Harmonies- Order- Regularity",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990205
+        },
+        {
+          "id": 9902053,
+          "content": "Order- Proportions- Regularity",
+          "is_correct": true,
+          "index_order": 2,
+          "question_target_id": 990205
+        },
+        {
+          "id": 9902054,
+          "content": "Proportions- Harmonies- Order",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990205
+        }
+      ]
+    },
+    {
+      "id": 990209,
+      "content": "Fill in the blank with the correct words:\nAesthetics and ethics each deal with sorts of value. We evaluate works of art, non-artefacts and certainly each other.........; and we evaluate actions, events and persons.........",
+      "explanation": "Đáp án đúng: A\nGiải thích: Chúng ta đánh giá tác phẩm nghệ thuật về mặt thẩm mỹ (aesthetically) và đánh giá hành động, sự kiện, con người về mặt đạo đức (ethically).",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9902091,
+          "content": "aesthetically, ethically",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990209
+        },
+        {
+          "id": 9902092,
+          "content": "ethically, aesthetically,",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990209
+        },
+        {
+          "id": 9902093,
+          "content": "aesthetically, emotionally",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990209
+        },
+        {
+          "id": 9902094,
+          "content": "Emotionally, ethically",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990209
+        }
+      ]
+    },
+    {
+      "id": 990223,
+      "content": "What is an advantage in Collingwood's artistic view/perspective?",
+      "explanation": "Đáp án đúng: A\nGiải thích: Ưu điểm trong quan điểm nghệ thuật của Collingwood là lý thuyết biểu đạt nghệ thuật có thể áp dụng phổ quát cho mọi loại hình nghệ thuật.",
+      "quizTargetId": 9901,
+      "answersList": [
+        {
+          "id": 9902231,
+          "content": "It can be applied universally to all forms of art.",
+          "is_correct": true,
+          "index_order": 0,
+          "question_target_id": 990223
+        },
+        {
+          "id": 9902232,
+          "content": "Distinguishes artwork from art itself, essentially a spiritual rather than a material thing.",
+          "is_correct": false,
+          "index_order": 1,
+          "question_target_id": 990223
+        },
+        {
+          "id": 9902233,
+          "content": "Argues about \"entertainment art\".",
+          "is_correct": false,
+          "index_order": 2,
+          "question_target_id": 990223
+        },
+        {
+          "id": 9902234,
+          "content": "Argues about magic art.",
+          "is_correct": false,
+          "index_order": 3,
+          "question_target_id": 990223
+        }
+      ]
+    }
+  ]
+}

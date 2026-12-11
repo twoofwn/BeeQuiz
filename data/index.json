@@ -1,6 +1,11 @@
 {
   "quizzes": [
     {
+      "path": "data/AET102c - FE.json",
+      "name": "AET102c - FE",
+      "count": 133
+    },
+    {
       "path": "data/HCM202 - FE - 1.json",
       "name": "HCM202C - FE - QuizApp",
       "count": 643
@@ -61,14 +66,34 @@
       "count": 10
     },
     {
+      "path": "data/MLN122 - FE - lastest.json",
+      "name": "MLN122 - Final Exam",
+      "count": 544
+    },
+    {
+      "path": "data/MLN122 - PT - lastest.json",
+      "name": "MLN122 - Progress Test",
+      "count": 196
+    },
+    {
       "path": "data/MLN131 - FE - 1.json",
       "name": "MLN131 - FE - QuizApp",
       "count": 432
     },
     {
+      "path": "data/PRM392 - FE - update FA26.json",
+      "name": "PRM392 - Final Exam update FA26",
+      "count": 324
+    },
+    {
       "path": "data/PRM393 - FE - 1.json",
       "name": "PRM393 - FE - QuizApp",
       "count": 96
+    },
+    {
+      "path": "data/PRM393 - PT3.json",
+      "name": "PRM393 - Flutter PT3 practice (Modules 7-12)",
+      "count": 123
     },
     {
       "path": "data/VNR202 - FE - 1.json",
